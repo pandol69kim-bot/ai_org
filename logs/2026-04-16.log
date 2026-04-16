@@ -1,0 +1,1196 @@
+[2026-04-16T02:12:19.992Z] [INFO] [main] 🚀 AI Organization System 시작...
+[2026-04-16T02:12:20.017Z] [INFO] [queue] Worker 시작: concurrency=2
+[2026-04-16T02:12:20.019Z] [INFO] [main] ✅ Orchestrator 준비 완료. 태스크 대기 중...
+[2026-04-16T02:14:11.077Z] [INFO] [main] 🚀 AI Organization System 시작...
+[2026-04-16T02:14:11.090Z] [INFO] [queue] Worker 시작: concurrency=2
+[2026-04-16T02:14:11.114Z] [INFO] [scheduler] ⏰ 스케줄러 시작...
+[2026-04-16T02:14:11.091Z] [INFO] [main] ✅ Orchestrator 준비 완료. 태스크 대기 중...
+[2026-04-16T02:14:11.147Z] [INFO] [scheduler] ✅ 스케줄러 등록 완료
+[2026-04-16T02:14:11.147Z] [INFO] [scheduler]   - 평일 09:00: 일간 브리핑
+[2026-04-16T02:14:11.147Z] [INFO] [scheduler]   - 매주 월 09:00: 주간 계획
+[2026-04-16T02:14:11.147Z] [INFO] [scheduler]   - 평일 18:00: 일간 요약 알림
+[2026-04-16T02:14:11.147Z] [INFO] [scheduler]   - 매달 1일 10:00: 월간 재무 리포트
+[2026-04-16T02:14:11.610Z] [INFO] [worker] ✅ Worker 준비 완료 (concurrency: 2, 분당 최대: 10)
+[2026-04-16T02:14:12.385Z] [INFO] [worker] ✅ Worker 준비 완료 (concurrency: 2, 분당 최대: 10)
+[2026-04-16T02:14:48.697Z] [INFO] [queue] 📤 태스크 추가: 1 (priority: 1)
+[2026-04-16T02:14:48.702Z] [INFO] [orchestrator] [cli_1776305688658] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘..."
+[2026-04-16T02:14:48.703Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:14:48.703Z] [INFO] [orchestrator] [cli_1776305688658] → 경영지원 부서로 라우팅
+[2026-04-16T02:14:48.708Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:14:49.026Z] [WARN] [orchestrator] [cli_1776305688658] API 오류 - 1000ms 후 재시도 (1/3)
+[2026-04-16T02:14:50.029Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:14:50.270Z] [WARN] [orchestrator] [cli_1776305688658] API 오류 - 2000ms 후 재시도 (2/3)
+[2026-04-16T02:14:52.284Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:14:52.529Z] [WARN] [orchestrator] [cli_1776305688658] API 오류 - 4000ms 후 재시도 (3/3)
+[2026-04-16T02:14:56.543Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:14:56.827Z] [ERROR] [orchestrator] [cli_1776305688658] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6eHFfbdYPjpWr7YrwMQ"}
+[2026-04-16T02:14:56.828Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776305688658]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6eHFfbdYPjpWr7YrwMQ"}
+태스크: 이번 주 인스타그램 포스팅 3개 작성해줘
+[2026-04-16T02:15:00.044Z] [INFO] [orchestrator] [cli_1776305688658] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘..."
+[2026-04-16T02:15:00.044Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:15:00.044Z] [INFO] [orchestrator] [cli_1776305688658] → 경영지원 부서로 라우팅
+[2026-04-16T02:15:00.047Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:15:00.283Z] [WARN] [orchestrator] [cli_1776305688658] API 오류 - 1000ms 후 재시도 (1/3)
+[2026-04-16T02:15:01.300Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:15:01.546Z] [WARN] [orchestrator] [cli_1776305688658] API 오류 - 2000ms 후 재시도 (2/3)
+[2026-04-16T02:15:03.565Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:15:03.824Z] [WARN] [orchestrator] [cli_1776305688658] API 오류 - 4000ms 후 재시도 (3/3)
+[2026-04-16T02:15:07.828Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:15:08.059Z] [ERROR] [orchestrator] [cli_1776305688658] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6eJ5tkVQptHhs5rhXvr"}
+[2026-04-16T02:15:08.061Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776305688658]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6eJ5tkVQptHhs5rhXvr"}
+태스크: 이번 주 인스타그램 포스팅 3개 작성해줘
+[2026-04-16T02:15:13.308Z] [INFO] [worker] [Worker] Job 1 처리 시작
+[2026-04-16T02:15:13.309Z] [INFO] [orchestrator] [cli_1776305688658] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘..."
+[2026-04-16T02:15:13.309Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:15:13.309Z] [INFO] [orchestrator] [cli_1776305688658] → 경영지원 부서로 라우팅
+[2026-04-16T02:15:13.313Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:15:13.573Z] [WARN] [orchestrator] [cli_1776305688658] API 오류 - 1000ms 후 재시도 (1/3)
+[2026-04-16T02:15:14.584Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:15:14.812Z] [WARN] [orchestrator] [cli_1776305688658] API 오류 - 2000ms 후 재시도 (2/3)
+[2026-04-16T02:15:16.820Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:15:17.187Z] [WARN] [orchestrator] [cli_1776305688658] API 오류 - 4000ms 후 재시도 (3/3)
+[2026-04-16T02:15:21.202Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:15:21.591Z] [ERROR] [orchestrator] [cli_1776305688658] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6eK56um9N23m1dMqV4C"}
+[2026-04-16T02:15:21.593Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776305688658]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6eK56um9N23m1dMqV4C"}
+태스크: 이번 주 인스타그램 포스팅 3개 작성해줘
+[2026-04-16T02:15:22.796Z] [ERROR] [queue] ❌ Job 1 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6eK56um9N23m1dMqV4C"}
+[2026-04-16T02:15:22.796Z] [ERROR] [queue] ❌ Job 1 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6eK56um9N23m1dMqV4C"}
+[2026-04-16T02:15:22.796Z] [ERROR] [worker] ❌ Job 1 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6eK56um9N23m1dMqV4C"}
+[2026-04-16T02:15:22.796Z] [ERROR] [queue] ❌ Job 1 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6eK56um9N23m1dMqV4C"}
+[2026-04-16T02:15:22.797Z] [ERROR] [queue] ❌ Job 1 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6eK56um9N23m1dMqV4C"}
+[2026-04-16T02:21:47.310Z] [INFO] [queue] 📤 태스크 추가: 2 (priority: 1)
+[2026-04-16T02:21:47.314Z] [INFO] [worker] [Worker] Job 2 처리 시작
+[2026-04-16T02:21:47.314Z] [INFO] [orchestrator] [cli_1776306107273] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘..."
+[2026-04-16T02:21:47.315Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:21:47.315Z] [INFO] [orchestrator] [cli_1776306107273] → 경영지원 부서로 라우팅
+[2026-04-16T02:21:47.320Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:21:47.595Z] [WARN] [orchestrator] [cli_1776306107273] API 오류 - 1000ms 후 재시도 (1/3)
+[2026-04-16T02:21:48.612Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:21:48.837Z] [WARN] [orchestrator] [cli_1776306107273] API 오류 - 2000ms 후 재시도 (2/3)
+[2026-04-16T02:21:50.853Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:21:51.080Z] [WARN] [orchestrator] [cli_1776306107273] API 오류 - 4000ms 후 재시도 (3/3)
+[2026-04-16T02:21:55.097Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:21:55.373Z] [ERROR] [orchestrator] [cli_1776306107273] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6ep7ExNR88p9hwmNbP6"}
+[2026-04-16T02:21:55.375Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776306107273]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6ep7ExNR88p9hwmNbP6"}
+태스크: 이번 주 인스타그램 포스팅 3개 작성해줘
+[2026-04-16T02:21:56.562Z] [ERROR] [worker] ❌ Job 2 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6ep7ExNR88p9hwmNbP6"}
+[2026-04-16T02:21:58.606Z] [INFO] [worker] [Worker] Job 2 처리 시작
+[2026-04-16T02:21:58.606Z] [INFO] [orchestrator] [cli_1776306107273] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘..."
+[2026-04-16T02:21:58.607Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:21:58.607Z] [INFO] [orchestrator] [cli_1776306107273] → 경영지원 부서로 라우팅
+[2026-04-16T02:21:58.609Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:21:58.899Z] [WARN] [orchestrator] [cli_1776306107273] API 오류 - 1000ms 후 재시도 (1/3)
+[2026-04-16T02:21:59.902Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:22:00.127Z] [WARN] [orchestrator] [cli_1776306107273] API 오류 - 2000ms 후 재시도 (2/3)
+[2026-04-16T02:22:02.144Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:22:02.375Z] [WARN] [orchestrator] [cli_1776306107273] API 오류 - 4000ms 후 재시도 (3/3)
+[2026-04-16T02:22:06.378Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:22:06.602Z] [ERROR] [orchestrator] [cli_1776306107273] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6epwQtLvadx77b89BQE"}
+[2026-04-16T02:22:06.604Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776306107273]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6epwQtLvadx77b89BQE"}
+태스크: 이번 주 인스타그램 포스팅 3개 작성해줘
+[2026-04-16T02:22:07.701Z] [ERROR] [worker] ❌ Job 2 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6epwQtLvadx77b89BQE"}
+[2026-04-16T02:22:11.763Z] [INFO] [worker] [Worker] Job 2 처리 시작
+[2026-04-16T02:22:11.764Z] [INFO] [orchestrator] [cli_1776306107273] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘..."
+[2026-04-16T02:22:11.764Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:22:11.764Z] [INFO] [orchestrator] [cli_1776306107273] → 경영지원 부서로 라우팅
+[2026-04-16T02:22:11.767Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:22:12.014Z] [WARN] [orchestrator] [cli_1776306107273] API 오류 - 1000ms 후 재시도 (1/3)
+[2026-04-16T02:22:13.017Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:22:13.234Z] [WARN] [orchestrator] [cli_1776306107273] API 오류 - 2000ms 후 재시도 (2/3)
+[2026-04-16T02:22:15.244Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:22:15.463Z] [WARN] [orchestrator] [cli_1776306107273] API 오류 - 4000ms 후 재시도 (3/3)
+[2026-04-16T02:22:19.477Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:22:19.752Z] [ERROR] [orchestrator] [cli_1776306107273] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6equUaeyWTbf1V8DmWN"}
+[2026-04-16T02:22:19.754Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776306107273]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6equUaeyWTbf1V8DmWN"}
+태스크: 이번 주 인스타그램 포스팅 3개 작성해줘
+[2026-04-16T02:22:20.850Z] [ERROR] [worker] ❌ Job 2 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6equUaeyWTbf1V8DmWN"}
+[2026-04-16T02:22:20.851Z] [ERROR] [queue] ❌ Job 2 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6equUaeyWTbf1V8DmWN"}
+[2026-04-16T02:22:20.850Z] [ERROR] [queue] ❌ Job 2 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6equUaeyWTbf1V8DmWN"}
+[2026-04-16T02:22:20.851Z] [ERROR] [queue] ❌ Job 2 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6equUaeyWTbf1V8DmWN"}
+[2026-04-16T02:22:20.851Z] [ERROR] [queue] ❌ Job 2 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6equUaeyWTbf1V8DmWN"}
+[2026-04-16T02:22:45.473Z] [INFO] [main] 🚀 AI Organization System 시작...
+[2026-04-16T02:22:45.484Z] [INFO] [queue] Worker 시작: concurrency=2
+[2026-04-16T02:22:45.484Z] [INFO] [main] ✅ Orchestrator 준비 완료. 태스크 대기 중...
+[2026-04-16T02:22:45.620Z] [INFO] [worker] ✅ Worker 준비 완료 (concurrency: 2, 분당 최대: 10)
+[2026-04-16T02:22:46.021Z] [INFO] [worker] ✅ Worker 준비 완료 (concurrency: 2, 분당 최대: 10)
+[2026-04-16T02:22:46.363Z] [INFO] [scheduler] ⏰ 스케줄러 시작...
+[2026-04-16T02:22:46.391Z] [INFO] [scheduler] ✅ 스케줄러 등록 완료
+[2026-04-16T02:22:46.391Z] [INFO] [scheduler]   - 평일 09:00: 일간 브리핑
+[2026-04-16T02:22:46.391Z] [INFO] [scheduler]   - 매주 월 09:00: 주간 계획
+[2026-04-16T02:22:46.391Z] [INFO] [scheduler]   - 평일 18:00: 일간 요약 알림
+[2026-04-16T02:22:46.391Z] [INFO] [scheduler]   - 매달 1일 10:00: 월간 재무 리포트
+[2026-04-16T02:22:52.031Z] [INFO] [queue] 📤 태스크 추가: 3 (priority: 1)
+[2026-04-16T02:22:52.031Z] [INFO] [orchestrator] [cli_1776306171994] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘..."
+[2026-04-16T02:22:52.032Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:22:52.032Z] [INFO] [orchestrator] [cli_1776306171994] → 경영지원 부서로 라우팅
+[2026-04-16T02:22:52.037Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:22:52.430Z] [WARN] [orchestrator] [cli_1776306171994] API 오류 - 1000ms 후 재시도 (1/3)
+[2026-04-16T02:22:53.440Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:22:53.772Z] [WARN] [orchestrator] [cli_1776306171994] API 오류 - 2000ms 후 재시도 (2/3)
+[2026-04-16T02:22:55.776Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:22:55.998Z] [WARN] [orchestrator] [cli_1776306171994] API 오류 - 4000ms 후 재시도 (3/3)
+[2026-04-16T02:23:00.011Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:23:00.233Z] [ERROR] [orchestrator] [cli_1776306171994] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6ettimezqeCb722Lj76"}
+[2026-04-16T02:23:00.235Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776306171994]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6ettimezqeCb722Lj76"}
+태스크: 이번 주 인스타그램 포스팅 3개 작성해줘
+[2026-04-16T02:23:03.515Z] [INFO] [orchestrator] [cli_1776306171994] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘..."
+[2026-04-16T02:23:03.515Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:23:03.515Z] [INFO] [orchestrator] [cli_1776306171994] → 경영지원 부서로 라우팅
+[2026-04-16T02:23:03.520Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:23:03.777Z] [WARN] [orchestrator] [cli_1776306171994] API 오류 - 1000ms 후 재시도 (1/3)
+[2026-04-16T02:23:04.783Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:23:05.064Z] [WARN] [orchestrator] [cli_1776306171994] API 오류 - 2000ms 후 재시도 (2/3)
+[2026-04-16T02:23:07.074Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:23:07.466Z] [WARN] [orchestrator] [cli_1776306171994] API 오류 - 4000ms 후 재시도 (3/3)
+[2026-04-16T02:23:11.481Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:23:11.714Z] [ERROR] [orchestrator] [cli_1776306171994] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6eujnXc3FYrLmRgZqP2"}
+[2026-04-16T02:23:11.716Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776306171994]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6eujnXc3FYrLmRgZqP2"}
+태스크: 이번 주 인스타그램 포스팅 3개 작성해줘
+[2026-04-16T02:23:16.981Z] [INFO] [worker] [Worker] Job 3 처리 시작
+[2026-04-16T02:23:16.982Z] [INFO] [orchestrator] [cli_1776306171994] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘..."
+[2026-04-16T02:23:16.982Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:23:16.982Z] [INFO] [orchestrator] [cli_1776306171994] → 경영지원 부서로 라우팅
+[2026-04-16T02:23:16.987Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:23:17.254Z] [WARN] [orchestrator] [cli_1776306171994] API 오류 - 1000ms 후 재시도 (1/3)
+[2026-04-16T02:23:18.266Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:23:18.720Z] [WARN] [orchestrator] [cli_1776306171994] API 오류 - 2000ms 후 재시도 (2/3)
+[2026-04-16T02:23:20.729Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:23:21.129Z] [WARN] [orchestrator] [cli_1776306171994] API 오류 - 4000ms 후 재시도 (3/3)
+[2026-04-16T02:23:25.146Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:23:25.376Z] [ERROR] [orchestrator] [cli_1776306171994] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6evkB8LgHNx6SDCvyFQ"}
+[2026-04-16T02:23:25.378Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776306171994]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6evkB8LgHNx6SDCvyFQ"}
+태스크: 이번 주 인스타그램 포스팅 3개 작성해줘
+[2026-04-16T02:23:26.622Z] [ERROR] [queue] ❌ Job 3 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6evkB8LgHNx6SDCvyFQ"}
+[2026-04-16T02:23:26.627Z] [ERROR] [queue] ❌ Job 3 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6evkB8LgHNx6SDCvyFQ"}
+[2026-04-16T02:23:26.625Z] [ERROR] [queue] ❌ Job 3 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6evkB8LgHNx6SDCvyFQ"}
+[2026-04-16T02:23:26.623Z] [ERROR] [queue] ❌ Job 3 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6evkB8LgHNx6SDCvyFQ"}
+[2026-04-16T02:23:26.627Z] [ERROR] [worker] ❌ Job 3 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6evkB8LgHNx6SDCvyFQ"}
+[2026-04-16T02:25:24.497Z] [INFO] [main] 🚀 AI Organization System 시작...
+[2026-04-16T02:25:24.527Z] [INFO] [queue] Worker 시작: concurrency=2
+[2026-04-16T02:25:24.528Z] [INFO] [main] ✅ Orchestrator 준비 완료. 태스크 대기 중...
+[2026-04-16T02:25:24.670Z] [INFO] [worker] ✅ Worker 준비 완료 (concurrency: 2, 분당 최대: 10)
+[2026-04-16T02:25:25.030Z] [INFO] [worker] ✅ Worker 준비 완료 (concurrency: 2, 분당 최대: 10)
+[2026-04-16T02:25:25.372Z] [INFO] [scheduler] ⏰ 스케줄러 시작...
+[2026-04-16T02:25:25.410Z] [INFO] [scheduler] ✅ 스케줄러 등록 완료
+[2026-04-16T02:25:25.411Z] [INFO] [scheduler]   - 평일 09:00: 일간 브리핑
+[2026-04-16T02:25:25.411Z] [INFO] [scheduler]   - 매주 월 09:00: 주간 계획
+[2026-04-16T02:25:25.411Z] [INFO] [scheduler]   - 평일 18:00: 일간 요약 알림
+[2026-04-16T02:25:25.411Z] [INFO] [scheduler]   - 매달 1일 10:00: 월간 재무 리포트
+[2026-04-16T02:25:32.791Z] [INFO] [queue] 📤 태스크 추가: 4 (priority: 1)
+[2026-04-16T02:25:32.794Z] [INFO] [orchestrator] [cli_1776306332753] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘..."
+[2026-04-16T02:25:32.795Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:25:32.795Z] [INFO] [orchestrator] [cli_1776306332753] → 경영지원 부서로 라우팅
+[2026-04-16T02:25:32.799Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:25:33.296Z] [WARN] [orchestrator] [cli_1776306332753] API 오류 - 1000ms 후 재시도 (1/3)
+[2026-04-16T02:25:34.312Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:25:34.536Z] [WARN] [orchestrator] [cli_1776306332753] API 오류 - 2000ms 후 재시도 (2/3)
+[2026-04-16T02:25:36.546Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:25:37.072Z] [WARN] [orchestrator] [cli_1776306332753] API 오류 - 4000ms 후 재시도 (3/3)
+[2026-04-16T02:25:41.079Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:25:41.343Z] [ERROR] [orchestrator] [cli_1776306332753] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6f6mP5pFDqyCLN58AUX"}
+[2026-04-16T02:25:41.347Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776306332753]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6f6mP5pFDqyCLN58AUX"}
+태스크: 이번 주 인스타그램 포스팅 3개 작성해줘
+[2026-04-16T02:25:44.670Z] [INFO] [orchestrator] [cli_1776306332753] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘..."
+[2026-04-16T02:25:44.670Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:25:44.670Z] [INFO] [orchestrator] [cli_1776306332753] → 경영지원 부서로 라우팅
+[2026-04-16T02:25:44.672Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:25:44.888Z] [WARN] [orchestrator] [cli_1776306332753] API 오류 - 1000ms 후 재시도 (1/3)
+[2026-04-16T02:25:45.895Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:25:46.118Z] [WARN] [orchestrator] [cli_1776306332753] API 오류 - 2000ms 후 재시도 (2/3)
+[2026-04-16T02:25:48.137Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:25:48.359Z] [WARN] [orchestrator] [cli_1776306332753] API 오류 - 4000ms 후 재시도 (3/3)
+[2026-04-16T02:25:52.367Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:25:52.685Z] [ERROR] [orchestrator] [cli_1776306332753] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6f7bgCzMaEQzP1EAKVa"}
+[2026-04-16T02:25:52.686Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776306332753]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6f7bgCzMaEQzP1EAKVa"}
+태스크: 이번 주 인스타그램 포스팅 3개 작성해줘
+[2026-04-16T02:25:57.829Z] [INFO] [orchestrator] [cli_1776306332753] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘..."
+[2026-04-16T02:25:57.829Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:25:57.829Z] [INFO] [orchestrator] [cli_1776306332753] → 경영지원 부서로 라우팅
+[2026-04-16T02:25:57.831Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:25:58.067Z] [WARN] [orchestrator] [cli_1776306332753] API 오류 - 1000ms 후 재시도 (1/3)
+[2026-04-16T02:25:59.077Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:25:59.332Z] [WARN] [orchestrator] [cli_1776306332753] API 오류 - 2000ms 후 재시도 (2/3)
+[2026-04-16T02:26:01.336Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:26:01.730Z] [WARN] [orchestrator] [cli_1776306332753] API 오류 - 4000ms 후 재시도 (3/3)
+[2026-04-16T02:26:05.740Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅
+[2026-04-16T02:26:05.990Z] [ERROR] [orchestrator] [cli_1776306332753] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6f8at7Wc3uU3LDt3uQ1"}
+[2026-04-16T02:26:05.991Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776306332753]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6f8at7Wc3uU3LDt3uQ1"}
+태스크: 이번 주 인스타그램 포스팅 3개 작성해줘
+[2026-04-16T02:26:07.140Z] [ERROR] [queue] ❌ Job 4 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6f8at7Wc3uU3LDt3uQ1"}
+[2026-04-16T02:26:07.136Z] [ERROR] [queue] ❌ Job 4 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6f8at7Wc3uU3LDt3uQ1"}
+[2026-04-16T02:26:07.142Z] [ERROR] [queue] ❌ Job 4 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6f8at7Wc3uU3LDt3uQ1"}
+[2026-04-16T02:26:07.142Z] [ERROR] [queue] ❌ Job 4 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6f8at7Wc3uU3LDt3uQ1"}
+[2026-04-16T02:28:49.699Z] [INFO] [worker] [Worker] Job 5 처리 시작
+[2026-04-16T02:28:49.694Z] [INFO] [queue] 📤 태스크 추가: 5 (priority: 1)
+[2026-04-16T02:28:49.699Z] [INFO] [orchestrator] [cli_1776306529658] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘 SNS..."
+[2026-04-16T02:28:49.699Z] [INFO] [orchestrator] [cli_1776306529658] → 마케팅 부서로 라우팅
+[2026-04-16T02:28:49.990Z] [WARN] [orchestrator] [cli_1776306529658] API 오류 - 1000ms 후 재시도 (1/3)
+[2026-04-16T02:28:51.219Z] [WARN] [orchestrator] [cli_1776306529658] API 오류 - 2000ms 후 재시도 (2/3)
+[2026-04-16T02:28:53.454Z] [WARN] [orchestrator] [cli_1776306529658] API 오류 - 4000ms 후 재시도 (3/3)
+[2026-04-16T02:28:57.808Z] [ERROR] [orchestrator] [cli_1776306529658] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6fMFUAefgboh3KQBQmF"}
+[2026-04-16T02:28:57.810Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776306529658]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6fMFUAefgboh3KQBQmF"}
+태스크: 이번 주 인스타그램 포스팅 3개 작성해줘 SNS
+[2026-04-16T02:28:59.119Z] [ERROR] [worker] ❌ Job 5 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6fMFUAefgboh3KQBQmF"}
+[2026-04-16T02:29:01.189Z] [INFO] [orchestrator] [cli_1776306529658] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘 SNS..."
+[2026-04-16T02:29:01.189Z] [INFO] [orchestrator] [cli_1776306529658] → 마케팅 부서로 라우팅
+[2026-04-16T02:29:01.417Z] [WARN] [orchestrator] [cli_1776306529658] API 오류 - 1000ms 후 재시도 (1/3)
+[2026-04-16T02:29:02.662Z] [WARN] [orchestrator] [cli_1776306529658] API 오류 - 2000ms 후 재시도 (2/3)
+[2026-04-16T02:29:04.994Z] [WARN] [orchestrator] [cli_1776306529658] API 오류 - 4000ms 후 재시도 (3/3)
+[2026-04-16T02:29:09.480Z] [ERROR] [orchestrator] [cli_1776306529658] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6fN6hqxaHXu3gpd8jd4"}
+[2026-04-16T02:29:09.482Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776306529658]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6fN6hqxaHXu3gpd8jd4"}
+태스크: 이번 주 인스타그램 포스팅 3개 작성해줘 SNS
+[2026-04-16T02:29:14.650Z] [INFO] [orchestrator] [cli_1776306529658] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘 SNS..."
+[2026-04-16T02:29:14.650Z] [INFO] [orchestrator] [cli_1776306529658] → 마케팅 부서로 라우팅
+[2026-04-16T02:29:15.081Z] [WARN] [orchestrator] [cli_1776306529658] API 오류 - 1000ms 후 재시도 (1/3)
+[2026-04-16T02:29:16.365Z] [WARN] [orchestrator] [cli_1776306529658] API 오류 - 2000ms 후 재시도 (2/3)
+[2026-04-16T02:29:18.607Z] [WARN] [orchestrator] [cli_1776306529658] API 오류 - 4000ms 후 재시도 (3/3)
+[2026-04-16T02:29:22.859Z] [ERROR] [orchestrator] [cli_1776306529658] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6fP6agdTXM37bGfZbDb"}
+[2026-04-16T02:29:22.860Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776306529658]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6fP6agdTXM37bGfZbDb"}
+태스크: 이번 주 인스타그램 포스팅 3개 작성해줘 SNS
+[2026-04-16T02:29:23.959Z] [ERROR] [queue] ❌ Job 5 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6fP6agdTXM37bGfZbDb"}
+[2026-04-16T02:29:23.959Z] [ERROR] [queue] ❌ Job 5 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6fP6agdTXM37bGfZbDb"}
+[2026-04-16T02:29:23.959Z] [ERROR] [queue] ❌ Job 5 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6fP6agdTXM37bGfZbDb"}
+[2026-04-16T02:29:23.960Z] [ERROR] [queue] ❌ Job 5 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6fP6agdTXM37bGfZbDb"}
+[2026-04-16T02:57:50.825Z] [INFO] [main] 🚀 AI Organization System 시작...
+[2026-04-16T02:57:50.842Z] [INFO] [queue] Worker 시작: concurrency=2
+[2026-04-16T02:57:50.843Z] [INFO] [main] ✅ Orchestrator 준비 완료. 태스크 대기 중...
+[2026-04-16T02:57:50.904Z] [INFO] [worker] ✅ Worker 준비 완료 (concurrency: 2, 분당 최대: 10)
+[2026-04-16T02:57:51.328Z] [INFO] [worker] ✅ Worker 준비 완료 (concurrency: 2, 분당 최대: 10)
+[2026-04-16T02:57:51.462Z] [INFO] [scheduler] ⏰ 스케줄러 시작...
+[2026-04-16T02:57:51.491Z] [INFO] [scheduler] ✅ 스케줄러 등록 완료
+[2026-04-16T02:57:51.491Z] [INFO] [scheduler]   - 평일 09:00: 일간 브리핑
+[2026-04-16T02:57:51.492Z] [INFO] [scheduler]   - 매주 월 09:00: 주간 계획
+[2026-04-16T02:57:51.492Z] [INFO] [scheduler]   - 평일 18:00: 일간 요약 알림
+[2026-04-16T02:57:51.492Z] [INFO] [scheduler]   - 매달 1일 10:00: 월간 재무 리포트
+[2026-04-16T02:58:00.256Z] [INFO] [orchestrator] [cli_1776308280218] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘 SNS..."
+[2026-04-16T02:58:00.257Z] [INFO] [orchestrator] [cli_1776308280218] → 마케팅 부서로 라우팅
+[2026-04-16T02:58:00.252Z] [INFO] [queue] 📤 태스크 추가: 6 (priority: 1)
+[2026-04-16T02:58:00.799Z] [WARN] [orchestrator] [cli_1776308280218] API 오류 - 1000ms 후 재시도 (1/3)
+[2026-04-16T02:58:02.039Z] [WARN] [orchestrator] [cli_1776308280218] API 오류 - 2000ms 후 재시도 (2/3)
+[2026-04-16T02:58:04.329Z] [WARN] [orchestrator] [cli_1776308280218] API 오류 - 4000ms 후 재시도 (3/3)
+[2026-04-16T02:58:08.574Z] [ERROR] [orchestrator] [cli_1776308280218] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6haJpBP9i4vZPf2ayre"}
+[2026-04-16T02:58:08.577Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776308280218]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6haJpBP9i4vZPf2ayre"}
+태스크: 이번 주 인스타그램 포스팅 3개 작성해줘 SNS
+[2026-04-16T02:58:11.871Z] [INFO] [orchestrator] [cli_1776308280218] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘 SNS..."
+[2026-04-16T02:58:11.871Z] [INFO] [orchestrator] [cli_1776308280218] → 마케팅 부서로 라우팅
+[2026-04-16T02:58:12.092Z] [WARN] [orchestrator] [cli_1776308280218] API 오류 - 1000ms 후 재시도 (1/3)
+[2026-04-16T02:58:13.358Z] [WARN] [orchestrator] [cli_1776308280218] API 오류 - 2000ms 후 재시도 (2/3)
+[2026-04-16T02:58:15.593Z] [WARN] [orchestrator] [cli_1776308280218] API 오류 - 4000ms 후 재시도 (3/3)
+[2026-04-16T02:58:19.841Z] [ERROR] [orchestrator] [cli_1776308280218] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6hb8ys8Y4v2FdpKag1D"}
+[2026-04-16T02:58:19.843Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776308280218]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6hb8ys8Y4v2FdpKag1D"}
+태스크: 이번 주 인스타그램 포스팅 3개 작성해줘 SNS
+[2026-04-16T02:58:25.030Z] [INFO] [orchestrator] [cli_1776308280218] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘 SNS..."
+[2026-04-16T02:58:25.030Z] [INFO] [orchestrator] [cli_1776308280218] → 마케팅 부서로 라우팅
+[2026-04-16T02:58:25.268Z] [WARN] [orchestrator] [cli_1776308280218] API 오류 - 1000ms 후 재시도 (1/3)
+[2026-04-16T02:58:26.512Z] [WARN] [orchestrator] [cli_1776308280218] API 오류 - 2000ms 후 재시도 (2/3)
+[2026-04-16T02:58:28.781Z] [WARN] [orchestrator] [cli_1776308280218] API 오류 - 4000ms 후 재시도 (3/3)
+[2026-04-16T02:58:33.071Z] [ERROR] [orchestrator] [cli_1776308280218] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6hc7KS62NBGk9rLpvMN"}
+[2026-04-16T02:58:33.073Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776308280218]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6hc7KS62NBGk9rLpvMN"}
+태스크: 이번 주 인스타그램 포스팅 3개 작성해줘 SNS
+[2026-04-16T02:58:34.240Z] [ERROR] [queue] ❌ Job 6 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6hc7KS62NBGk9rLpvMN"}
+[2026-04-16T02:58:34.241Z] [ERROR] [queue] ❌ Job 6 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6hc7KS62NBGk9rLpvMN"}
+[2026-04-16T02:58:34.241Z] [ERROR] [queue] ❌ Job 6 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6hc7KS62NBGk9rLpvMN"}
+[2026-04-16T02:58:34.241Z] [ERROR] [queue] ❌ Job 6 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6hc7KS62NBGk9rLpvMN"}
+[2026-04-16T04:22:34.903Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:22:34.906Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:22:34.925Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:34.926Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:34.938Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:34.939Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:35.912Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:22:35.912Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:22:35.927Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:35.930Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:35.943Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:35.945Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:36.929Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:22:36.930Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:22:36.948Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:36.949Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:36.961Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:36.962Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:37.935Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:22:37.935Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:22:37.966Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:37.967Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:37.967Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:37.968Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:38.938Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:22:38.938Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:22:38.985Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:38.986Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:38.986Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:38.986Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:40.043Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:22:40.045Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:22:40.093Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:40.094Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:40.094Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:40.094Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:43.042Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:22:43.043Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:22:43.094Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:43.095Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:43.096Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:43.097Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:51.160Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:22:51.160Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:22:51.206Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:51.207Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:51.209Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:22:51.209Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:23:11.180Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:23:11.180Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:23:11.232Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:23:11.232Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:23:11.237Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:23:11.238Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:23:31.186Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:23:31.186Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:23:31.245Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:23:31.245Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:23:31.245Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:23:31.245Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:23:51.201Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:23:51.201Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:23:51.263Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:23:51.264Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:23:51.264Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:23:51.265Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:24:11.213Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:24:11.213Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:24:11.281Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:24:11.281Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:24:11.282Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:24:11.282Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:24:31.221Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:24:31.222Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:24:31.285Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:24:31.286Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:24:31.285Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:24:31.286Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:24:51.226Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:24:51.227Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:24:51.299Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:24:51.299Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:24:51.300Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:24:51.301Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:25:11.241Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:25:11.242Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:25:11.307Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:25:11.307Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:25:11.308Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:25:11.308Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:25:31.255Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:25:31.256Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:25:31.319Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:25:31.320Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:25:31.319Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:25:31.320Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:25:51.259Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:25:51.259Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:25:51.336Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:25:51.336Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:25:51.336Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:25:51.337Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:26:11.267Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:26:11.267Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:26:11.346Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:26:11.347Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:26:11.347Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:26:11.347Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:26:31.273Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:26:31.275Z] [ERROR] [queue] Worker 에러: Reached the max retries per request limit (which is 20). Refer to "maxRetriesPerRequest" option for details.
+[2026-04-16T04:26:31.275Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:26:31.353Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:26:31.354Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:26:31.354Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:26:31.354Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:26:31.357Z] [ERROR] [worker] Worker 내부 오류: Reached the max retries per request limit (which is 20). Refer to "maxRetriesPerRequest" option for details.
+[2026-04-16T04:26:31.357Z] [ERROR] [worker] Worker 내부 오류: Reached the max retries per request limit (which is 20). Refer to "maxRetriesPerRequest" option for details.
+[2026-04-16T04:26:51.287Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:26:51.288Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:26:51.366Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:26:51.366Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:26:51.367Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:26:51.367Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:27:11.302Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:27:11.303Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:27:11.382Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:27:11.382Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:27:11.382Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:27:11.382Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:27:31.321Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:27:31.322Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:27:31.400Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:27:31.400Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:27:31.400Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:27:31.401Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:27:51.337Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:27:51.337Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:27:51.415Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:27:51.416Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:27:51.417Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:27:51.417Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:28:11.350Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:28:11.351Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:28:11.427Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:28:11.428Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:28:11.428Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:28:11.428Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:28:31.360Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:28:31.361Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:28:31.437Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:28:31.438Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:28:31.438Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:28:31.438Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:28:51.370Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:28:51.372Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:28:51.450Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:28:51.450Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:28:51.450Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:28:51.450Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:29:11.375Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:29:11.375Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:29:11.455Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:29:11.456Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:29:11.456Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:29:11.455Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:29:31.378Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:29:31.379Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:29:31.471Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:29:31.471Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:29:31.472Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:29:31.472Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:29:51.392Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:29:51.393Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:29:51.487Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:29:51.488Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:29:51.488Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:29:51.489Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:30:11.411Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:30:11.412Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:30:11.503Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:30:11.503Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:30:11.504Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:30:11.503Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:30:31.422Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:30:31.422Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:30:31.516Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:30:31.516Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:30:31.517Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:30:31.517Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:30:51.443Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:30:51.444Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:30:51.537Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:30:51.537Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:30:51.540Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:30:51.541Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:31:11.459Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:31:11.461Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:31:11.554Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:31:11.555Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:31:11.554Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:31:11.556Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:31:31.475Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:31:31.475Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:31:31.569Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:31:31.569Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:31:31.570Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:31:31.570Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:31:51.491Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:31:51.491Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:31:51.584Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:31:51.584Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:31:51.585Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:31:51.585Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:32:11.498Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:32:11.499Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:32:11.594Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:32:11.594Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:32:11.595Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:32:11.595Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:32:31.508Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:32:31.508Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:32:31.600Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:32:31.601Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:32:31.601Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:32:31.601Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:32:51.517Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:32:51.517Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:32:51.611Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:32:51.611Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:32:51.612Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:32:51.611Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:33:11.535Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:33:11.536Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:33:11.630Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:33:11.632Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:33:11.632Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:33:11.633Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:33:31.545Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:33:31.546Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:33:31.546Z] [ERROR] [queue] Worker 에러: Reached the max retries per request limit (which is 20). Refer to "maxRetriesPerRequest" option for details.
+[2026-04-16T04:33:31.639Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:33:31.640Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:33:31.640Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:33:31.640Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:33:31.641Z] [ERROR] [worker] Worker 내부 오류: Reached the max retries per request limit (which is 20). Refer to "maxRetriesPerRequest" option for details.
+[2026-04-16T04:33:31.641Z] [ERROR] [worker] Worker 내부 오류: Reached the max retries per request limit (which is 20). Refer to "maxRetriesPerRequest" option for details.
+[2026-04-16T04:33:51.549Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:33:51.550Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:33:51.657Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:33:51.656Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:33:51.658Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:33:51.657Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:34:11.567Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:34:11.569Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:34:11.673Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:34:11.674Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:34:11.676Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:34:11.678Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:34:31.585Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:34:31.586Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:34:31.680Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:34:31.680Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:34:31.695Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:34:31.697Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:17.876Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:42:17.877Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:17.892Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:17.893Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:17.894Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:17.894Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:42:18.892Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:18.893Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:42:18.893Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:18.907Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:42:18.908Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:18.908Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:19.909Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:19.909Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:42:19.910Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:42:19.910Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:19.924Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:19.925Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:20.926Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:42:20.926Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:20.927Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:42:20.927Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:20.942Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:20.942Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:21.940Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:42:21.940Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:21.941Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:42:21.941Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:21.954Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:21.955Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:23.053Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:42:23.053Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:42:23.054Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:23.054Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:23.068Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:23.069Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:26.048Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:26.049Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:42:26.050Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:26.051Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:42:26.065Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:26.065Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:34.160Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:42:34.161Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:42:34.161Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:34.161Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:34.176Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:34.177Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:54.178Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:54.178Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:54.178Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:42:54.179Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:42:54.194Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:42:54.195Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:43:14.182Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:43:14.182Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:43:14.199Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:43:14.201Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:43:14.214Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:43:14.215Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:47:58.470Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:47:58.470Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:47:58.470Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:47:58.471Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:47:58.473Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:47:58.473Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:47:59.484Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:47:59.485Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:47:59.486Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:47:59.487Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:47:59.489Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:47:59.489Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:00.496Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:48:00.496Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:00.496Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:00.496Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:48:00.499Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:00.499Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:01.499Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:48:01.500Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:01.500Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:48:01.500Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:01.516Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:01.520Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:02.516Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:02.516Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:48:02.516Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:02.517Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:48:02.532Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:02.533Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:03.520Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:03.520Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:03.534Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:48:03.534Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:48:03.549Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:03.550Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:04.627Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:04.627Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:04.640Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:48:04.641Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:48:04.656Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:04.656Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:07.611Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:07.611Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:07.627Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:48:07.627Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:48:07.641Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:07.642Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:15.726Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:15.726Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:15.741Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:48:15.742Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:48:15.757Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:15.758Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:35.737Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:35.738Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:35.754Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:48:35.755Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:48:35.769Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:35.770Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:55.754Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:55.754Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:55.770Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:48:55.771Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:48:55.783Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:48:55.785Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:49:15.776Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:49:15.777Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:49:15.790Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:49:15.791Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:49:15.791Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:49:15.792Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:49:35.781Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:49:35.781Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:49:35.796Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:49:35.796Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:49:35.797Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:49:35.797Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:49:55.800Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:49:55.800Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:49:55.814Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:49:55.815Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:49:55.815Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:49:55.815Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:50:15.812Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:50:15.812Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:50:15.827Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:50:15.827Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:50:15.828Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:50:15.829Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:50:35.821Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:50:35.821Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:50:35.838Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:50:35.838Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T04:50:35.841Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T04:50:35.842Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:11:11.194Z] [ERROR] [worker] Worker 내부 오류: read ECONNRESET
+[2026-04-16T05:11:11.206Z] [ERROR] [worker] Worker 내부 오류: read ECONNRESET
+[2026-04-16T05:11:11.205Z] [ERROR] [worker] Worker 내부 오류: read ECONNRESET
+[2026-04-16T05:11:11.207Z] [ERROR] [worker] Worker 내부 오류: read ECONNRESET
+[2026-04-16T05:11:11.211Z] [ERROR] [queue] Worker 에러: read ECONNRESET
+[2026-04-16T05:11:11.212Z] [ERROR] [queue] Worker 에러: read ECONNRESET
+[2026-04-16T05:11:12.206Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:11:12.207Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:11:12.222Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:11:12.223Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:11:12.223Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:11:12.223Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:11:13.218Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:11:13.222Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:11:13.231Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:11:13.232Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:11:13.235Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:11:13.235Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:11:14.230Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:11:14.231Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:11:14.245Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:11:14.246Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:11:14.246Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:11:14.245Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:11:15.260Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:11:15.260Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:11:15.259Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:11:15.262Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:11:15.266Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:11:15.266Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:11:16.365Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:11:16.366Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:11:16.366Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:11:16.366Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:11:16.382Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:11:16.382Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:11:19.362Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:11:19.363Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:11:19.365Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:11:19.366Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:11:19.378Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:11:19.378Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:17:58.373Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:17:58.373Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:17:58.373Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:17:58.373Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:17:58.374Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:17:58.375Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:17:59.389Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:17:59.390Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:17:59.391Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:17:59.391Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:17:59.392Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:17:59.392Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:18:00.404Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:18:00.405Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:18:00.406Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:00.407Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:00.406Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:00.408Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:01.410Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:18:01.411Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:18:01.424Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:01.425Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:01.425Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:01.425Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:02.425Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:18:02.425Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:18:02.440Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:02.441Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:02.441Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:02.441Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:03.435Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:18:03.436Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:18:03.451Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:03.452Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:03.452Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:03.452Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:04.549Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:18:04.550Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:18:04.563Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:04.563Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:04.564Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:04.563Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:07.546Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:18:07.548Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:18:07.560Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:07.561Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:07.561Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:07.562Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:15.668Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:18:15.668Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:15.668Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:18:15.668Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:15.683Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:15.684Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:35.673Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:18:35.673Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:18:35.685Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:35.686Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:35.701Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:35.702Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:55.689Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:18:55.689Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:18:55.703Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:55.704Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:55.719Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:18:55.720Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:31:38.892Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:31:38.911Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:31:38.915Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:31:38.928Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:31:38.964Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:31:38.963Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:31:39.902Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:31:39.927Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:31:39.928Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:31:39.944Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:31:39.976Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:31:39.976Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:31:40.916Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:31:40.929Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:31:40.930Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:31:40.951Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:31:40.992Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:31:40.992Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:31:41.932Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:31:41.933Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:31:41.946Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:31:41.968Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:31:41.999Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:31:41.999Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:31:42.943Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:31:42.943Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:31:42.963Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:31:42.980Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:31:43.005Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:31:43.006Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:31:44.048Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:31:44.048Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:31:44.076Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:31:44.091Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:31:44.108Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:31:44.109Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:31:47.105Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:31:47.106Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T05:31:47.228Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:31:47.232Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:31:47.272Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T05:31:47.281Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T06:41:10.815Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T06:41:10.817Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T06:41:10.833Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T06:41:10.834Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T06:41:10.850Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T06:41:10.853Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T06:41:11.825Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T06:41:11.826Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T06:41:11.843Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T06:41:11.843Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T06:41:11.860Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T06:41:11.861Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T06:41:12.832Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T06:41:12.833Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T06:41:12.848Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T06:41:12.848Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T06:41:12.866Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T06:41:12.866Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T06:41:13.841Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T06:41:13.842Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T06:41:13.854Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T06:41:13.854Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T06:41:13.868Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T06:41:13.870Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T06:41:14.859Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T06:41:14.860Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T06:41:14.861Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T06:41:14.862Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T06:41:14.875Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T06:41:14.876Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T06:41:15.969Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T06:41:15.970Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T06:41:15.971Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T06:41:15.972Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T06:41:15.985Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T06:41:15.985Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:07:03.134Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:03.133Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:07:03.135Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:03.136Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:07:03.138Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:03.140Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:04.152Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:04.153Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:07:04.153Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:07:04.154Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:04.154Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:04.158Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:05.165Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:05.167Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:05.168Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:07:05.169Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:07:05.170Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:05.170Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:06.182Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:06.183Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:06.185Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:06.186Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:06.187Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:07:06.188Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:07:07.189Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:07.190Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:07.211Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:07.212Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:07:07.213Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:07:07.212Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:08.195Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:08.196Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:08.227Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:08.228Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:07:08.228Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:07:08.227Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:09.299Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:09.300Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:09.331Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:09.331Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:09.336Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:07:09.336Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:07:12.293Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:12.293Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:12.325Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:07:12.326Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:07:12.329Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:12.330Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:20.414Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:20.418Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:20.435Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:07:20.436Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:20.437Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:20.438Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:07:40.435Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:40.435Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:40.451Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:07:40.451Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:07:40.452Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:07:40.451Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:03.688Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:03.695Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:03.709Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:03.709Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:03.722Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:35:03.726Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:35:04.700Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:04.702Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:04.720Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:04.721Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:04.739Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:35:04.741Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:35:05.727Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:05.730Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:05.745Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:35:05.746Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:35:05.769Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:05.772Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:06.765Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:06.767Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:35:06.768Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:35:06.766Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:06.785Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:06.786Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:07.781Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:07.782Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:35:07.781Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:07.782Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:35:07.798Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:07.799Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:08.890Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:08.890Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:08.893Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:35:08.893Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:35:08.907Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:08.907Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:11.880Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:11.881Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:35:11.881Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:11.881Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:35:11.897Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:11.898Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:20.001Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:20.001Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:35:20.001Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:20.001Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:35:20.022Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:20.022Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:40.017Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:40.017Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:35:40.017Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:35:40.017Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:40.032Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:35:40.033Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:36:00.029Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:36:00.029Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:36:00.031Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:36:00.033Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:36:00.051Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:36:00.052Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:36:20.038Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:36:20.038Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:36:20.038Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:36:20.040Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:36:20.071Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:36:20.071Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:53:51.872Z] [ERROR] [worker] Worker 내부 오류: write ECONNABORTED
+[2026-04-16T07:53:51.874Z] [ERROR] [worker] Worker 내부 오류: write ECONNABORTED
+[2026-04-16T07:53:51.882Z] [ERROR] [queue] Worker 에러: write ECONNABORTED
+[2026-04-16T07:53:51.889Z] [ERROR] [queue] Worker 에러: write ECONNABORTED
+[2026-04-16T07:53:52.803Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:53:52.809Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:53:52.885Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:53:52.887Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:53:52.899Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:53:52.900Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:53:53.817Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:53:53.819Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:53:53.908Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:53:53.909Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:53:53.912Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:53:53.913Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:53:54.832Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:53:54.833Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:53:54.915Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:53:54.915Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:53:54.932Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:53:54.932Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:53:55.867Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:53:55.869Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:53:55.925Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:53:55.926Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:53:55.937Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:53:55.938Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:53:56.913Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:53:56.914Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:53:56.930Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:53:56.931Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:53:56.945Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:53:56.946Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:53:58.030Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:53:58.031Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:53:58.035Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:53:58.035Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T07:53:58.054Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T07:53:58.055Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:01:54.632Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:01:54.633Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:01:54.637Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:01:54.637Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:01:54.639Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:01:54.640Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:01:55.649Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:01:55.651Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:01:55.652Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:01:55.653Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:01:55.654Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:01:55.657Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:01:56.654Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:01:56.655Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:01:56.674Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:01:56.675Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:01:56.675Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:01:56.676Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:01:57.663Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:01:57.663Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:01:57.685Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:01:57.688Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:01:57.690Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:01:57.691Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:01:58.673Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:01:58.675Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:01:58.708Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:01:58.709Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:01:58.711Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:01:58.713Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:01:59.682Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:01:59.682Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:01:59.722Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:01:59.724Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:01:59.728Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:01:59.728Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:02:00.782Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:02:00.782Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:02:00.831Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:02:00.833Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:02:00.833Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:02:00.833Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:02:03.778Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:02:03.779Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:02:03.829Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:02:03.830Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:02:03.830Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:02:03.831Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:22.114Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:09:22.114Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:09:22.130Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:22.130Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:22.134Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:22.135Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:23.131Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:09:23.132Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:09:23.147Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:23.147Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:23.148Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:23.148Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:24.144Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:09:24.145Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:09:24.165Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:24.165Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:24.166Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:24.166Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:25.163Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:09:25.163Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:09:25.178Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:25.178Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:25.179Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:25.180Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:26.172Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:09:26.173Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:09:26.187Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:26.188Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:26.187Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:26.189Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:27.179Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:09:27.179Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:09:27.192Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:27.192Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:27.193Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:27.193Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:28.284Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:09:28.284Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:09:28.300Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:28.300Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:28.300Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:28.301Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:31.272Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:09:31.275Z] [ERROR] [queue] Worker 에러:
+[2026-04-16T08:09:31.289Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:31.291Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:31.293Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T08:09:31.294Z] [ERROR] [worker] Worker 내부 오류:
+[2026-04-16T09:00:00.594Z] [INFO] [scheduler] 📊 일간 요약 알림 전송
+[2026-04-16T09:00:00.610Z] [INFO] [notifier] [알림] 📊 AI 조직 일간 현황 리포트: 총 처리 태스크: 0개
+[2026-04-16T09:22:55.992Z] [INFO] [queue] 📤 태스크 추가: 1 (priority: 1)
+[2026-04-16T09:22:56.037Z] [INFO] [worker] [Worker] Job 1 처리 시작
+[2026-04-16T09:22:56.044Z] [INFO] [orchestrator] [cli_1776331375891] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘 SNS..."
+[2026-04-16T09:22:56.045Z] [INFO] [orchestrator] [cli_1776331375891] → 마케팅 부서로 라우팅
+[2026-04-16T09:22:56.450Z] [WARN] [orchestrator] [cli_1776331375891] API 오류 - 1000ms 후 재시도 (1/3)
+[2026-04-16T09:22:57.730Z] [WARN] [orchestrator] [cli_1776331375891] API 오류 - 2000ms 후 재시도 (2/3)
+[2026-04-16T09:23:00.012Z] [WARN] [orchestrator] [cli_1776331375891] API 오류 - 4000ms 후 재시도 (3/3)
+[2026-04-16T09:23:04.506Z] [ERROR] [orchestrator] [cli_1776331375891] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca7CvontbxqUAyprY1BZw"}
+[2026-04-16T09:23:04.510Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776331375891]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca7CvontbxqUAyprY1BZw"}
+태스크: 이번 주 인스타그램 포스팅 3개 작성해줘 SNS
+[2026-04-16T09:23:06.045Z] [ERROR] [worker] ❌ Job 1 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca7CvontbxqUAyprY1BZw"}
+[2026-04-16T09:23:08.058Z] [INFO] [worker] [Worker] Job 1 처리 시작
+[2026-04-16T09:23:08.058Z] [INFO] [orchestrator] [cli_1776331375891] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘 SNS..."
+[2026-04-16T09:23:08.059Z] [INFO] [orchestrator] [cli_1776331375891] → 마케팅 부서로 라우팅
+[2026-04-16T09:23:08.286Z] [WARN] [orchestrator] [cli_1776331375891] API 오류 - 1000ms 후 재시도 (1/3)
+[2026-04-16T09:23:09.509Z] [WARN] [orchestrator] [cli_1776331375891] API 오류 - 2000ms 후 재시도 (2/3)
+[2026-04-16T09:23:11.756Z] [WARN] [orchestrator] [cli_1776331375891] API 오류 - 4000ms 후 재시도 (3/3)
+[2026-04-16T09:23:15.999Z] [ERROR] [orchestrator] [cli_1776331375891] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca7Cwfv9NgMJVy1CMZAEz"}
+[2026-04-16T09:23:16.000Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776331375891]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca7Cwfv9NgMJVy1CMZAEz"}
+태스크: 이번 주 인스타그램 포스팅 3개 작성해줘 SNS
+[2026-04-16T09:23:17.259Z] [ERROR] [worker] ❌ Job 1 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca7Cwfv9NgMJVy1CMZAEz"}
+[2026-04-16T09:23:21.268Z] [INFO] [orchestrator] [cli_1776331375891] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘 SNS..."
+[2026-04-16T09:23:21.271Z] [INFO] [orchestrator] [cli_1776331375891] → 마케팅 부서로 라우팅
+[2026-04-16T09:23:21.587Z] [WARN] [orchestrator] [cli_1776331375891] API 오류 - 1000ms 후 재시도 (1/3)
+[2026-04-16T09:23:22.892Z] [WARN] [orchestrator] [cli_1776331375891] API 오류 - 2000ms 후 재시도 (2/3)
+[2026-04-16T09:23:25.174Z] [WARN] [orchestrator] [cli_1776331375891] API 오류 - 4000ms 후 재시도 (3/3)
+[2026-04-16T09:23:29.504Z] [ERROR] [orchestrator] [cli_1776331375891] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca7CxfJiThpavd26wHyb5"}
+[2026-04-16T09:23:29.505Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776331375891]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca7CxfJiThpavd26wHyb5"}
+태스크: 이번 주 인스타그램 포스팅 3개 작성해줘 SNS
+[2026-04-16T09:23:30.722Z] [ERROR] [queue] ❌ Job 1 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca7CxfJiThpavd26wHyb5"}
+[2026-04-16T09:23:30.721Z] [ERROR] [queue] ❌ Job 1 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca7CxfJiThpavd26wHyb5"}
+[2026-04-16T09:23:30.723Z] [ERROR] [queue] ❌ Job 1 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca7CxfJiThpavd26wHyb5"}
+[2026-04-16T09:23:30.724Z] [ERROR] [queue] ❌ Job 1 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca7CxfJiThpavd26wHyb5"}

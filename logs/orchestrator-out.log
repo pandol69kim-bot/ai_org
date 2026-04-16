@@ -1,0 +1,448 @@
+2026-04-16 11:14:11: [32m[2026-04-16T02:14:11.077Z] [INFO] [main] 🚀 AI Organization System 시작...[0m
+2026-04-16 11:14:11: [32m[2026-04-16T02:14:11.090Z] [INFO] [queue] Worker 시작: concurrency=2[0m
+2026-04-16 11:14:11: [32m[2026-04-16T02:14:11.091Z] [INFO] [main] ✅ Orchestrator 준비 완료. 태스크 대기 중...[0m
+2026-04-16 11:14:48: [32m[2026-04-16T02:14:48.702Z] [INFO] [orchestrator] [cli_1776305688658] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘..."[0m
+2026-04-16 11:14:48: [33m[2026-04-16T02:14:48.703Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:14:48: [32m[2026-04-16T02:14:48.703Z] [INFO] [orchestrator] [cli_1776305688658] → 경영지원 부서로 라우팅[0m
+2026-04-16 11:14:48: [33m[2026-04-16T02:14:48.708Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:14:49: [33m[2026-04-16T02:14:49.026Z] [WARN] [orchestrator] [cli_1776305688658] API 오류 - 1000ms 후 재시도 (1/3)[0m
+2026-04-16 11:14:50: [33m[2026-04-16T02:14:50.029Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:14:50: [33m[2026-04-16T02:14:50.270Z] [WARN] [orchestrator] [cli_1776305688658] API 오류 - 2000ms 후 재시도 (2/3)[0m
+2026-04-16 11:14:52: [33m[2026-04-16T02:14:52.284Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:14:52: [33m[2026-04-16T02:14:52.529Z] [WARN] [orchestrator] [cli_1776305688658] API 오류 - 4000ms 후 재시도 (3/3)[0m
+2026-04-16 11:14:56: [33m[2026-04-16T02:14:56.543Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:14:56: [31m[2026-04-16T02:14:56.827Z] [ERROR] [orchestrator] [cli_1776305688658] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6eHFfbdYPjpWr7YrwMQ"}[0m
+2026-04-16 11:14:56: [31m[2026-04-16T02:14:56.828Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776305688658]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6eHFfbdYPjpWr7YrwMQ"}
+2026-04-16 11:14:56: 태스크: 이번 주 인스타그램 포스팅 3개 작성해줘[0m
+2026-04-16 11:15:00: [32m[2026-04-16T02:15:00.044Z] [INFO] [orchestrator] [cli_1776305688658] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘..."[0m
+2026-04-16 11:15:00: [33m[2026-04-16T02:15:00.044Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:15:00: [32m[2026-04-16T02:15:00.044Z] [INFO] [orchestrator] [cli_1776305688658] → 경영지원 부서로 라우팅[0m
+2026-04-16 11:15:00: [33m[2026-04-16T02:15:00.047Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:15:00: [33m[2026-04-16T02:15:00.283Z] [WARN] [orchestrator] [cli_1776305688658] API 오류 - 1000ms 후 재시도 (1/3)[0m
+2026-04-16 11:15:01: [33m[2026-04-16T02:15:01.300Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:15:01: [33m[2026-04-16T02:15:01.546Z] [WARN] [orchestrator] [cli_1776305688658] API 오류 - 2000ms 후 재시도 (2/3)[0m
+2026-04-16 11:15:03: [33m[2026-04-16T02:15:03.565Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:15:03: [33m[2026-04-16T02:15:03.824Z] [WARN] [orchestrator] [cli_1776305688658] API 오류 - 4000ms 후 재시도 (3/3)[0m
+2026-04-16 11:15:07: [33m[2026-04-16T02:15:07.828Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:15:08: [31m[2026-04-16T02:15:08.059Z] [ERROR] [orchestrator] [cli_1776305688658] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6eJ5tkVQptHhs5rhXvr"}[0m
+2026-04-16 11:15:08: [31m[2026-04-16T02:15:08.061Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776305688658]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6eJ5tkVQptHhs5rhXvr"}
+2026-04-16 11:15:08: 태스크: 이번 주 인스타그램 포스팅 3개 작성해줘[0m
+2026-04-16 11:15:22: [31m[2026-04-16T02:15:22.796Z] [ERROR] [queue] ❌ Job 1 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6eK56um9N23m1dMqV4C"}[0m
+2026-04-16 11:22:20: [31m[2026-04-16T02:22:20.850Z] [ERROR] [queue] ❌ Job 2 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6equUaeyWTbf1V8DmWN"}[0m
+2026-04-16 11:22:45: [32m[2026-04-16T02:22:45.473Z] [INFO] [main] 🚀 AI Organization System 시작...[0m
+2026-04-16 11:22:45: [32m[2026-04-16T02:22:45.484Z] [INFO] [queue] Worker 시작: concurrency=2[0m
+2026-04-16 11:22:45: [32m[2026-04-16T02:22:45.484Z] [INFO] [main] ✅ Orchestrator 준비 완료. 태스크 대기 중...[0m
+2026-04-16 11:22:52: [32m[2026-04-16T02:22:52.031Z] [INFO] [orchestrator] [cli_1776306171994] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘..."[0m
+2026-04-16 11:22:52: [33m[2026-04-16T02:22:52.032Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:22:52: [32m[2026-04-16T02:22:52.032Z] [INFO] [orchestrator] [cli_1776306171994] → 경영지원 부서로 라우팅[0m
+2026-04-16 11:22:52: [33m[2026-04-16T02:22:52.037Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:22:52: [33m[2026-04-16T02:22:52.430Z] [WARN] [orchestrator] [cli_1776306171994] API 오류 - 1000ms 후 재시도 (1/3)[0m
+2026-04-16 11:22:53: [33m[2026-04-16T02:22:53.440Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:22:53: [33m[2026-04-16T02:22:53.772Z] [WARN] [orchestrator] [cli_1776306171994] API 오류 - 2000ms 후 재시도 (2/3)[0m
+2026-04-16 11:22:55: [33m[2026-04-16T02:22:55.776Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:22:56: [33m[2026-04-16T02:22:55.998Z] [WARN] [orchestrator] [cli_1776306171994] API 오류 - 4000ms 후 재시도 (3/3)[0m
+2026-04-16 11:23:00: [33m[2026-04-16T02:23:00.011Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:23:00: [31m[2026-04-16T02:23:00.233Z] [ERROR] [orchestrator] [cli_1776306171994] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6ettimezqeCb722Lj76"}[0m
+2026-04-16 11:23:00: [31m[2026-04-16T02:23:00.235Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776306171994]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6ettimezqeCb722Lj76"}
+2026-04-16 11:23:00: 태스크: 이번 주 인스타그램 포스팅 3개 작성해줘[0m
+2026-04-16 11:23:03: [32m[2026-04-16T02:23:03.515Z] [INFO] [orchestrator] [cli_1776306171994] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘..."[0m
+2026-04-16 11:23:03: [33m[2026-04-16T02:23:03.515Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:23:03: [32m[2026-04-16T02:23:03.515Z] [INFO] [orchestrator] [cli_1776306171994] → 경영지원 부서로 라우팅[0m
+2026-04-16 11:23:03: [33m[2026-04-16T02:23:03.520Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:23:03: [33m[2026-04-16T02:23:03.777Z] [WARN] [orchestrator] [cli_1776306171994] API 오류 - 1000ms 후 재시도 (1/3)[0m
+2026-04-16 11:23:04: [33m[2026-04-16T02:23:04.783Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:23:05: [33m[2026-04-16T02:23:05.064Z] [WARN] [orchestrator] [cli_1776306171994] API 오류 - 2000ms 후 재시도 (2/3)[0m
+2026-04-16 11:23:07: [33m[2026-04-16T02:23:07.074Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:23:07: [33m[2026-04-16T02:23:07.466Z] [WARN] [orchestrator] [cli_1776306171994] API 오류 - 4000ms 후 재시도 (3/3)[0m
+2026-04-16 11:23:11: [33m[2026-04-16T02:23:11.481Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:23:11: [31m[2026-04-16T02:23:11.714Z] [ERROR] [orchestrator] [cli_1776306171994] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6eujnXc3FYrLmRgZqP2"}[0m
+2026-04-16 11:23:11: [31m[2026-04-16T02:23:11.716Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776306171994]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6eujnXc3FYrLmRgZqP2"}
+2026-04-16 11:23:11: 태스크: 이번 주 인스타그램 포스팅 3개 작성해줘[0m
+2026-04-16 11:23:26: [31m[2026-04-16T02:23:26.622Z] [ERROR] [queue] ❌ Job 3 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6evkB8LgHNx6SDCvyFQ"}[0m
+2026-04-16 11:25:24: [32m[2026-04-16T02:25:24.497Z] [INFO] [main] 🚀 AI Organization System 시작...[0m
+2026-04-16 11:25:24: [32m[2026-04-16T02:25:24.527Z] [INFO] [queue] Worker 시작: concurrency=2[0m
+2026-04-16 11:25:24: [32m[2026-04-16T02:25:24.528Z] [INFO] [main] ✅ Orchestrator 준비 완료. 태스크 대기 중...[0m
+2026-04-16 11:25:32: [32m[2026-04-16T02:25:32.794Z] [INFO] [orchestrator] [cli_1776306332753] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘..."[0m
+2026-04-16 11:25:32: [33m[2026-04-16T02:25:32.795Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:25:32: [32m[2026-04-16T02:25:32.795Z] [INFO] [orchestrator] [cli_1776306332753] → 경영지원 부서로 라우팅[0m
+2026-04-16 11:25:32: [33m[2026-04-16T02:25:32.799Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:25:33: [33m[2026-04-16T02:25:33.296Z] [WARN] [orchestrator] [cli_1776306332753] API 오류 - 1000ms 후 재시도 (1/3)[0m
+2026-04-16 11:25:34: [33m[2026-04-16T02:25:34.312Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:25:34: [33m[2026-04-16T02:25:34.536Z] [WARN] [orchestrator] [cli_1776306332753] API 오류 - 2000ms 후 재시도 (2/3)[0m
+2026-04-16 11:25:36: [33m[2026-04-16T02:25:36.546Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:25:37: [33m[2026-04-16T02:25:37.072Z] [WARN] [orchestrator] [cli_1776306332753] API 오류 - 4000ms 후 재시도 (3/3)[0m
+2026-04-16 11:25:41: [33m[2026-04-16T02:25:41.079Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:25:41: [31m[2026-04-16T02:25:41.343Z] [ERROR] [orchestrator] [cli_1776306332753] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6f6mP5pFDqyCLN58AUX"}[0m
+2026-04-16 11:25:41: [31m[2026-04-16T02:25:41.347Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776306332753]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6f6mP5pFDqyCLN58AUX"}
+2026-04-16 11:25:41: 태스크: 이번 주 인스타그램 포스팅 3개 작성해줘[0m
+2026-04-16 11:25:44: [32m[2026-04-16T02:25:44.670Z] [INFO] [orchestrator] [cli_1776306332753] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘..."[0m
+2026-04-16 11:25:44: [33m[2026-04-16T02:25:44.670Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:25:44: [32m[2026-04-16T02:25:44.670Z] [INFO] [orchestrator] [cli_1776306332753] → 경영지원 부서로 라우팅[0m
+2026-04-16 11:25:44: [33m[2026-04-16T02:25:44.672Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:25:44: [33m[2026-04-16T02:25:44.888Z] [WARN] [orchestrator] [cli_1776306332753] API 오류 - 1000ms 후 재시도 (1/3)[0m
+2026-04-16 11:25:45: [33m[2026-04-16T02:25:45.895Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:25:46: [33m[2026-04-16T02:25:46.118Z] [WARN] [orchestrator] [cli_1776306332753] API 오류 - 2000ms 후 재시도 (2/3)[0m
+2026-04-16 11:25:48: [33m[2026-04-16T02:25:48.137Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:25:48: [33m[2026-04-16T02:25:48.359Z] [WARN] [orchestrator] [cli_1776306332753] API 오류 - 4000ms 후 재시도 (3/3)[0m
+2026-04-16 11:25:52: [33m[2026-04-16T02:25:52.367Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:25:52: [31m[2026-04-16T02:25:52.685Z] [ERROR] [orchestrator] [cli_1776306332753] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6f7bgCzMaEQzP1EAKVa"}[0m
+2026-04-16 11:25:52: [31m[2026-04-16T02:25:52.686Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776306332753]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6f7bgCzMaEQzP1EAKVa"}
+2026-04-16 11:25:52: 태스크: 이번 주 인스타그램 포스팅 3개 작성해줘[0m
+2026-04-16 11:25:57: [32m[2026-04-16T02:25:57.829Z] [INFO] [orchestrator] [cli_1776306332753] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘..."[0m
+2026-04-16 11:25:57: [33m[2026-04-16T02:25:57.829Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:25:57: [32m[2026-04-16T02:25:57.829Z] [INFO] [orchestrator] [cli_1776306332753] → 경영지원 부서로 라우팅[0m
+2026-04-16 11:25:57: [33m[2026-04-16T02:25:57.831Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:25:58: [33m[2026-04-16T02:25:58.067Z] [WARN] [orchestrator] [cli_1776306332753] API 오류 - 1000ms 후 재시도 (1/3)[0m
+2026-04-16 11:25:59: [33m[2026-04-16T02:25:59.077Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:25:59: [33m[2026-04-16T02:25:59.332Z] [WARN] [orchestrator] [cli_1776306332753] API 오류 - 2000ms 후 재시도 (2/3)[0m
+2026-04-16 11:26:01: [33m[2026-04-16T02:26:01.336Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:26:01: [33m[2026-04-16T02:26:01.730Z] [WARN] [orchestrator] [cli_1776306332753] API 오류 - 4000ms 후 재시도 (3/3)[0m
+2026-04-16 11:26:05: [33m[2026-04-16T02:26:05.740Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:26:05: [31m[2026-04-16T02:26:05.990Z] [ERROR] [orchestrator] [cli_1776306332753] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6f8at7Wc3uU3LDt3uQ1"}[0m
+2026-04-16 11:26:05: [31m[2026-04-16T02:26:05.991Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776306332753]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6f8at7Wc3uU3LDt3uQ1"}
+2026-04-16 11:26:05: 태스크: 이번 주 인스타그램 포스팅 3개 작성해줘[0m
+2026-04-16 11:26:07: [31m[2026-04-16T02:26:07.140Z] [ERROR] [queue] ❌ Job 4 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6f8at7Wc3uU3LDt3uQ1"}[0m
+2026-04-16 11:29:01: [32m[2026-04-16T02:29:01.189Z] [INFO] [orchestrator] [cli_1776306529658] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘 SNS..."[0m
+2026-04-16 11:29:01: [32m[2026-04-16T02:29:01.189Z] [INFO] [orchestrator] [cli_1776306529658] → 마케팅 부서로 라우팅[0m
+2026-04-16 11:29:01: [33m[2026-04-16T02:29:01.417Z] [WARN] [orchestrator] [cli_1776306529658] API 오류 - 1000ms 후 재시도 (1/3)[0m
+2026-04-16 11:29:02: [33m[2026-04-16T02:29:02.662Z] [WARN] [orchestrator] [cli_1776306529658] API 오류 - 2000ms 후 재시도 (2/3)[0m
+2026-04-16 11:29:04: [33m[2026-04-16T02:29:04.994Z] [WARN] [orchestrator] [cli_1776306529658] API 오류 - 4000ms 후 재시도 (3/3)[0m
+2026-04-16 11:29:09: [31m[2026-04-16T02:29:09.480Z] [ERROR] [orchestrator] [cli_1776306529658] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6fN6hqxaHXu3gpd8jd4"}[0m
+2026-04-16 11:29:09: [31m[2026-04-16T02:29:09.482Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776306529658]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6fN6hqxaHXu3gpd8jd4"}
+2026-04-16 11:29:09: 태스크: 이번 주 인스타그램 포스팅 3개 작성해줘 SNS[0m
+2026-04-16 11:29:14: [32m[2026-04-16T02:29:14.650Z] [INFO] [orchestrator] [cli_1776306529658] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘 SNS..."[0m
+2026-04-16 11:29:14: [32m[2026-04-16T02:29:14.650Z] [INFO] [orchestrator] [cli_1776306529658] → 마케팅 부서로 라우팅[0m
+2026-04-16 11:29:15: [33m[2026-04-16T02:29:15.081Z] [WARN] [orchestrator] [cli_1776306529658] API 오류 - 1000ms 후 재시도 (1/3)[0m
+2026-04-16 11:29:16: [33m[2026-04-16T02:29:16.365Z] [WARN] [orchestrator] [cli_1776306529658] API 오류 - 2000ms 후 재시도 (2/3)[0m
+2026-04-16 11:29:18: [33m[2026-04-16T02:29:18.607Z] [WARN] [orchestrator] [cli_1776306529658] API 오류 - 4000ms 후 재시도 (3/3)[0m
+2026-04-16 11:29:22: [31m[2026-04-16T02:29:22.859Z] [ERROR] [orchestrator] [cli_1776306529658] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6fP6agdTXM37bGfZbDb"}[0m
+2026-04-16 11:29:22: [31m[2026-04-16T02:29:22.860Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776306529658]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6fP6agdTXM37bGfZbDb"}
+2026-04-16 11:29:22: 태스크: 이번 주 인스타그램 포스팅 3개 작성해줘 SNS[0m
+2026-04-16 11:29:23: [31m[2026-04-16T02:29:23.959Z] [ERROR] [queue] ❌ Job 5 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6fP6agdTXM37bGfZbDb"}[0m
+2026-04-16 11:57:50: [32m[2026-04-16T02:57:50.825Z] [INFO] [main] 🚀 AI Organization System 시작...[0m
+2026-04-16 11:57:50: [32m[2026-04-16T02:57:50.842Z] [INFO] [queue] Worker 시작: concurrency=2[0m
+2026-04-16 11:57:50: [32m[2026-04-16T02:57:50.843Z] [INFO] [main] ✅ Orchestrator 준비 완료. 태스크 대기 중...[0m
+2026-04-16 11:58:00: [32m[2026-04-16T02:58:00.256Z] [INFO] [orchestrator] [cli_1776308280218] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘 SNS..."[0m
+2026-04-16 11:58:00: [32m[2026-04-16T02:58:00.257Z] [INFO] [orchestrator] [cli_1776308280218] → 마케팅 부서로 라우팅[0m
+2026-04-16 11:58:00: [33m[2026-04-16T02:58:00.799Z] [WARN] [orchestrator] [cli_1776308280218] API 오류 - 1000ms 후 재시도 (1/3)[0m
+2026-04-16 11:58:02: [33m[2026-04-16T02:58:02.039Z] [WARN] [orchestrator] [cli_1776308280218] API 오류 - 2000ms 후 재시도 (2/3)[0m
+2026-04-16 11:58:04: [33m[2026-04-16T02:58:04.329Z] [WARN] [orchestrator] [cli_1776308280218] API 오류 - 4000ms 후 재시도 (3/3)[0m
+2026-04-16 11:58:08: [31m[2026-04-16T02:58:08.574Z] [ERROR] [orchestrator] [cli_1776308280218] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6haJpBP9i4vZPf2ayre"}[0m
+2026-04-16 11:58:08: [31m[2026-04-16T02:58:08.577Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776308280218]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6haJpBP9i4vZPf2ayre"}
+2026-04-16 11:58:08: 태스크: 이번 주 인스타그램 포스팅 3개 작성해줘 SNS[0m
+2026-04-16 11:58:11: [32m[2026-04-16T02:58:11.871Z] [INFO] [orchestrator] [cli_1776308280218] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘 SNS..."[0m
+2026-04-16 11:58:11: [32m[2026-04-16T02:58:11.871Z] [INFO] [orchestrator] [cli_1776308280218] → 마케팅 부서로 라우팅[0m
+2026-04-16 11:58:12: [33m[2026-04-16T02:58:12.092Z] [WARN] [orchestrator] [cli_1776308280218] API 오류 - 1000ms 후 재시도 (1/3)[0m
+2026-04-16 11:58:13: [33m[2026-04-16T02:58:13.358Z] [WARN] [orchestrator] [cli_1776308280218] API 오류 - 2000ms 후 재시도 (2/3)[0m
+2026-04-16 11:58:15: [33m[2026-04-16T02:58:15.593Z] [WARN] [orchestrator] [cli_1776308280218] API 오류 - 4000ms 후 재시도 (3/3)[0m
+2026-04-16 11:58:19: [31m[2026-04-16T02:58:19.841Z] [ERROR] [orchestrator] [cli_1776308280218] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6hb8ys8Y4v2FdpKag1D"}[0m
+2026-04-16 11:58:19: [31m[2026-04-16T02:58:19.843Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776308280218]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6hb8ys8Y4v2FdpKag1D"}
+2026-04-16 11:58:19: 태스크: 이번 주 인스타그램 포스팅 3개 작성해줘 SNS[0m
+2026-04-16 11:58:25: [32m[2026-04-16T02:58:25.030Z] [INFO] [orchestrator] [cli_1776308280218] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘 SNS..."[0m
+2026-04-16 11:58:25: [32m[2026-04-16T02:58:25.030Z] [INFO] [orchestrator] [cli_1776308280218] → 마케팅 부서로 라우팅[0m
+2026-04-16 11:58:25: [33m[2026-04-16T02:58:25.268Z] [WARN] [orchestrator] [cli_1776308280218] API 오류 - 1000ms 후 재시도 (1/3)[0m
+2026-04-16 11:58:26: [33m[2026-04-16T02:58:26.512Z] [WARN] [orchestrator] [cli_1776308280218] API 오류 - 2000ms 후 재시도 (2/3)[0m
+2026-04-16 11:58:28: [33m[2026-04-16T02:58:28.781Z] [WARN] [orchestrator] [cli_1776308280218] API 오류 - 4000ms 후 재시도 (3/3)[0m
+2026-04-16 11:58:33: [31m[2026-04-16T02:58:33.071Z] [ERROR] [orchestrator] [cli_1776308280218] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6hc7KS62NBGk9rLpvMN"}[0m
+2026-04-16 11:58:33: [31m[2026-04-16T02:58:33.073Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776308280218]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6hc7KS62NBGk9rLpvMN"}
+2026-04-16 11:58:33: 태스크: 이번 주 인스타그램 포스팅 3개 작성해줘 SNS[0m
+2026-04-16 11:58:34: [31m[2026-04-16T02:58:34.240Z] [ERROR] [queue] ❌ Job 6 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6hc7KS62NBGk9rLpvMN"}[0m
+2026-04-16 13:22:34: [31m[2026-04-16T04:22:34.903Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:22:34: [31m[2026-04-16T04:22:34.906Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:22:35: [31m[2026-04-16T04:22:35.912Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:22:35: [31m[2026-04-16T04:22:35.912Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:22:36: [31m[2026-04-16T04:22:36.929Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:22:36: [31m[2026-04-16T04:22:36.930Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:22:37: [31m[2026-04-16T04:22:37.935Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:22:37: [31m[2026-04-16T04:22:37.935Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:22:38: [31m[2026-04-16T04:22:38.938Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:22:38: [31m[2026-04-16T04:22:38.938Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:22:40: [31m[2026-04-16T04:22:40.043Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:22:40: [31m[2026-04-16T04:22:40.045Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:22:43: [31m[2026-04-16T04:22:43.042Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:22:43: [31m[2026-04-16T04:22:43.043Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:22:51: [31m[2026-04-16T04:22:51.160Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:22:51: [31m[2026-04-16T04:22:51.160Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:23:11: [31m[2026-04-16T04:23:11.180Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:23:11: [31m[2026-04-16T04:23:11.180Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:23:31: [31m[2026-04-16T04:23:31.186Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:23:31: [31m[2026-04-16T04:23:31.186Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:23:51: [31m[2026-04-16T04:23:51.201Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:23:51: [31m[2026-04-16T04:23:51.201Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:24:11: [31m[2026-04-16T04:24:11.213Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:24:11: [31m[2026-04-16T04:24:11.213Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:24:31: [31m[2026-04-16T04:24:31.221Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:24:31: [31m[2026-04-16T04:24:31.222Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:24:51: [31m[2026-04-16T04:24:51.226Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:24:51: [31m[2026-04-16T04:24:51.227Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:25:11: [31m[2026-04-16T04:25:11.241Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:25:11: [31m[2026-04-16T04:25:11.242Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:25:31: [31m[2026-04-16T04:25:31.255Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:25:31: [31m[2026-04-16T04:25:31.256Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:25:51: [31m[2026-04-16T04:25:51.259Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:25:51: [31m[2026-04-16T04:25:51.259Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:26:11: [31m[2026-04-16T04:26:11.267Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:26:11: [31m[2026-04-16T04:26:11.267Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:26:31: [31m[2026-04-16T04:26:31.273Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:26:31: [31m[2026-04-16T04:26:31.275Z] [ERROR] [queue] Worker 에러: Reached the max retries per request limit (which is 20). Refer to "maxRetriesPerRequest" option for details.[0m
+2026-04-16 13:26:31: [31m[2026-04-16T04:26:31.275Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:26:51: [31m[2026-04-16T04:26:51.287Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:26:51: [31m[2026-04-16T04:26:51.288Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:27:11: [31m[2026-04-16T04:27:11.302Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:27:11: [31m[2026-04-16T04:27:11.303Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:27:31: [31m[2026-04-16T04:27:31.321Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:27:31: [31m[2026-04-16T04:27:31.322Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:27:51: [31m[2026-04-16T04:27:51.337Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:27:51: [31m[2026-04-16T04:27:51.337Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:28:11: [31m[2026-04-16T04:28:11.350Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:28:11: [31m[2026-04-16T04:28:11.351Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:28:31: [31m[2026-04-16T04:28:31.360Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:28:31: [31m[2026-04-16T04:28:31.361Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:28:51: [31m[2026-04-16T04:28:51.370Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:28:51: [31m[2026-04-16T04:28:51.372Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:29:11: [31m[2026-04-16T04:29:11.375Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:29:11: [31m[2026-04-16T04:29:11.375Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:29:31: [31m[2026-04-16T04:29:31.378Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:29:31: [31m[2026-04-16T04:29:31.379Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:29:51: [31m[2026-04-16T04:29:51.392Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:29:51: [31m[2026-04-16T04:29:51.393Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:30:11: [31m[2026-04-16T04:30:11.411Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:30:11: [31m[2026-04-16T04:30:11.412Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:30:31: [31m[2026-04-16T04:30:31.422Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:30:31: [31m[2026-04-16T04:30:31.422Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:30:51: [31m[2026-04-16T04:30:51.443Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:30:51: [31m[2026-04-16T04:30:51.444Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:31:11: [31m[2026-04-16T04:31:11.459Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:31:11: [31m[2026-04-16T04:31:11.461Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:31:31: [31m[2026-04-16T04:31:31.475Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:31:31: [31m[2026-04-16T04:31:31.475Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:31:51: [31m[2026-04-16T04:31:51.491Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:31:51: [31m[2026-04-16T04:31:51.491Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:32:11: [31m[2026-04-16T04:32:11.498Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:32:11: [31m[2026-04-16T04:32:11.499Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:32:31: [31m[2026-04-16T04:32:31.508Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:32:31: [31m[2026-04-16T04:32:31.508Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:32:51: [31m[2026-04-16T04:32:51.517Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:32:51: [31m[2026-04-16T04:32:51.517Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:33:11: [31m[2026-04-16T04:33:11.535Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:33:11: [31m[2026-04-16T04:33:11.536Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:33:31: [31m[2026-04-16T04:33:31.545Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:33:31: [31m[2026-04-16T04:33:31.546Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:33:31: [31m[2026-04-16T04:33:31.546Z] [ERROR] [queue] Worker 에러: Reached the max retries per request limit (which is 20). Refer to "maxRetriesPerRequest" option for details.[0m
+2026-04-16 13:33:51: [31m[2026-04-16T04:33:51.549Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:33:51: [31m[2026-04-16T04:33:51.550Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:34:11: [31m[2026-04-16T04:34:11.567Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:34:11: [31m[2026-04-16T04:34:11.569Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:34:31: [31m[2026-04-16T04:34:31.585Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:34:31: [31m[2026-04-16T04:34:31.586Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:42:17: [31m[2026-04-16T04:42:17.876Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:42:17: [31m[2026-04-16T04:42:17.894Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:42:18: [31m[2026-04-16T04:42:18.893Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:42:18: [31m[2026-04-16T04:42:18.907Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:42:19: [31m[2026-04-16T04:42:19.909Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:42:19: [31m[2026-04-16T04:42:19.910Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:42:20: [31m[2026-04-16T04:42:20.926Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:42:20: [31m[2026-04-16T04:42:20.927Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:42:21: [31m[2026-04-16T04:42:21.940Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:42:21: [31m[2026-04-16T04:42:21.941Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:42:23: [31m[2026-04-16T04:42:23.053Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:42:23: [31m[2026-04-16T04:42:23.053Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:42:26: [31m[2026-04-16T04:42:26.049Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:42:26: [31m[2026-04-16T04:42:26.051Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:42:34: [31m[2026-04-16T04:42:34.160Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:42:34: [31m[2026-04-16T04:42:34.161Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:42:54: [31m[2026-04-16T04:42:54.178Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:42:54: [31m[2026-04-16T04:42:54.179Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:43:14: [31m[2026-04-16T04:43:14.199Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:43:14: [31m[2026-04-16T04:43:14.201Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:47:58: [31m[2026-04-16T04:47:58.470Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:47:58: [31m[2026-04-16T04:47:58.471Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:47:59: [31m[2026-04-16T04:47:59.486Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:47:59: [31m[2026-04-16T04:47:59.487Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:48:00: [31m[2026-04-16T04:48:00.496Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:48:00: [31m[2026-04-16T04:48:00.496Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:48:01: [31m[2026-04-16T04:48:01.499Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:48:01: [31m[2026-04-16T04:48:01.500Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:48:02: [31m[2026-04-16T04:48:02.516Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:48:02: [31m[2026-04-16T04:48:02.517Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:48:03: [31m[2026-04-16T04:48:03.534Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:48:03: [31m[2026-04-16T04:48:03.534Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:48:04: [31m[2026-04-16T04:48:04.640Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:48:04: [31m[2026-04-16T04:48:04.641Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:48:07: [31m[2026-04-16T04:48:07.627Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:48:07: [31m[2026-04-16T04:48:07.627Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:48:15: [31m[2026-04-16T04:48:15.741Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:48:15: [31m[2026-04-16T04:48:15.742Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:48:35: [31m[2026-04-16T04:48:35.754Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:48:35: [31m[2026-04-16T04:48:35.755Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:48:55: [31m[2026-04-16T04:48:55.770Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:48:55: [31m[2026-04-16T04:48:55.771Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:49:15: [31m[2026-04-16T04:49:15.791Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:49:15: [31m[2026-04-16T04:49:15.792Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:49:35: [31m[2026-04-16T04:49:35.796Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:49:35: [31m[2026-04-16T04:49:35.797Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:49:55: [31m[2026-04-16T04:49:55.815Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:49:55: [31m[2026-04-16T04:49:55.815Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:50:15: [31m[2026-04-16T04:50:15.828Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:50:15: [31m[2026-04-16T04:50:15.829Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:50:35: [31m[2026-04-16T04:50:35.838Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 13:50:35: [31m[2026-04-16T04:50:35.838Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:11:11: [31m[2026-04-16T05:11:11.211Z] [ERROR] [queue] Worker 에러: read ECONNRESET[0m
+2026-04-16 14:11:11: [31m[2026-04-16T05:11:11.212Z] [ERROR] [queue] Worker 에러: read ECONNRESET[0m
+2026-04-16 14:11:12: [31m[2026-04-16T05:11:12.223Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:11:12: [31m[2026-04-16T05:11:12.223Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:11:13: [31m[2026-04-16T05:11:13.235Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:11:13: [31m[2026-04-16T05:11:13.235Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:11:14: [31m[2026-04-16T05:11:14.246Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:11:14: [31m[2026-04-16T05:11:14.246Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:11:15: [31m[2026-04-16T05:11:15.260Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:11:15: [31m[2026-04-16T05:11:15.260Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:11:16: [31m[2026-04-16T05:11:16.366Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:11:16: [31m[2026-04-16T05:11:16.366Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:11:19: [31m[2026-04-16T05:11:19.362Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:11:19: [31m[2026-04-16T05:11:19.363Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:17:58: [31m[2026-04-16T05:17:58.373Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:17:58: [31m[2026-04-16T05:17:58.374Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:17:59: [31m[2026-04-16T05:17:59.391Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:17:59: [31m[2026-04-16T05:17:59.392Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:18:00: [31m[2026-04-16T05:18:00.404Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:18:00: [31m[2026-04-16T05:18:00.405Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:18:01: [31m[2026-04-16T05:18:01.410Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:18:01: [31m[2026-04-16T05:18:01.411Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:18:02: [31m[2026-04-16T05:18:02.425Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:18:02: [31m[2026-04-16T05:18:02.425Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:18:03: [31m[2026-04-16T05:18:03.435Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:18:03: [31m[2026-04-16T05:18:03.436Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:18:04: [31m[2026-04-16T05:18:04.549Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:18:04: [31m[2026-04-16T05:18:04.550Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:18:07: [31m[2026-04-16T05:18:07.546Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:18:07: [31m[2026-04-16T05:18:07.548Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:18:15: [31m[2026-04-16T05:18:15.668Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:18:15: [31m[2026-04-16T05:18:15.668Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:18:35: [31m[2026-04-16T05:18:35.673Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:18:35: [31m[2026-04-16T05:18:35.673Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:18:55: [31m[2026-04-16T05:18:55.689Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:18:55: [31m[2026-04-16T05:18:55.689Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:31:38: [31m[2026-04-16T05:31:38.892Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:31:38: [31m[2026-04-16T05:31:38.911Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:31:39: [31m[2026-04-16T05:31:39.902Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:31:39: [31m[2026-04-16T05:31:39.928Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:31:40: [31m[2026-04-16T05:31:40.916Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:31:40: [31m[2026-04-16T05:31:40.929Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:31:41: [31m[2026-04-16T05:31:41.932Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:31:41: [31m[2026-04-16T05:31:41.933Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:31:42: [31m[2026-04-16T05:31:42.943Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:31:42: [31m[2026-04-16T05:31:42.943Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:31:44: [31m[2026-04-16T05:31:44.048Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:31:44: [31m[2026-04-16T05:31:44.048Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:31:47: [31m[2026-04-16T05:31:47.105Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 14:31:47: [31m[2026-04-16T05:31:47.106Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 15:41:10: [31m[2026-04-16T06:41:10.850Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 15:41:10: [31m[2026-04-16T06:41:10.853Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 15:41:11: [31m[2026-04-16T06:41:11.860Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 15:41:11: [31m[2026-04-16T06:41:11.861Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 15:41:12: [31m[2026-04-16T06:41:12.866Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 15:41:12: [31m[2026-04-16T06:41:12.866Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 15:41:13: [31m[2026-04-16T06:41:13.868Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 15:41:13: [31m[2026-04-16T06:41:13.870Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 15:41:14: [31m[2026-04-16T06:41:14.875Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 15:41:14: [31m[2026-04-16T06:41:14.876Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 15:41:15: [31m[2026-04-16T06:41:15.985Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 15:41:15: [31m[2026-04-16T06:41:15.985Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:07:03: [31m[2026-04-16T07:07:03.133Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:07:03: [31m[2026-04-16T07:07:03.136Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:07:04: [31m[2026-04-16T07:07:04.153Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:07:04: [31m[2026-04-16T07:07:04.153Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:07:05: [31m[2026-04-16T07:07:05.168Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:07:05: [31m[2026-04-16T07:07:05.169Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:07:06: [31m[2026-04-16T07:07:06.187Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:07:06: [31m[2026-04-16T07:07:06.188Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:07:07: [31m[2026-04-16T07:07:07.212Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:07:07: [31m[2026-04-16T07:07:07.213Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:07:08: [31m[2026-04-16T07:07:08.228Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:07:08: [31m[2026-04-16T07:07:08.228Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:07:09: [31m[2026-04-16T07:07:09.336Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:07:09: [31m[2026-04-16T07:07:09.336Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:07:12: [31m[2026-04-16T07:07:12.325Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:07:12: [31m[2026-04-16T07:07:12.326Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:07:20: [31m[2026-04-16T07:07:20.435Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:07:20: [31m[2026-04-16T07:07:20.438Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:07:40: [31m[2026-04-16T07:07:40.451Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:07:40: [31m[2026-04-16T07:07:40.452Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:35:03: [31m[2026-04-16T07:35:03.722Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:35:03: [31m[2026-04-16T07:35:03.726Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:35:04: [31m[2026-04-16T07:35:04.739Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:35:04: [31m[2026-04-16T07:35:04.741Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:35:05: [31m[2026-04-16T07:35:05.745Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:35:05: [31m[2026-04-16T07:35:05.746Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:35:06: [31m[2026-04-16T07:35:06.767Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:35:06: [31m[2026-04-16T07:35:06.768Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:35:07: [31m[2026-04-16T07:35:07.782Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:35:07: [31m[2026-04-16T07:35:07.782Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:35:08: [31m[2026-04-16T07:35:08.893Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:35:08: [31m[2026-04-16T07:35:08.893Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:35:11: [31m[2026-04-16T07:35:11.881Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:35:11: [31m[2026-04-16T07:35:11.881Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:35:20: [31m[2026-04-16T07:35:20.001Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:35:20: [31m[2026-04-16T07:35:20.001Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:35:40: [31m[2026-04-16T07:35:40.017Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:35:40: [31m[2026-04-16T07:35:40.017Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:36:00: [31m[2026-04-16T07:36:00.031Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:36:00: [31m[2026-04-16T07:36:00.033Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:36:20: [31m[2026-04-16T07:36:20.038Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:36:20: [31m[2026-04-16T07:36:20.040Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:53:51: [31m[2026-04-16T07:53:51.882Z] [ERROR] [queue] Worker 에러: write ECONNABORTED[0m
+2026-04-16 16:53:51: [31m[2026-04-16T07:53:51.889Z] [ERROR] [queue] Worker 에러: write ECONNABORTED[0m
+2026-04-16 16:53:52: [31m[2026-04-16T07:53:52.899Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:53:52: [31m[2026-04-16T07:53:52.900Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:53:53: [31m[2026-04-16T07:53:53.908Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:53:53: [31m[2026-04-16T07:53:53.909Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:53:54: [31m[2026-04-16T07:53:54.915Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:53:54: [31m[2026-04-16T07:53:54.915Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:53:55: [31m[2026-04-16T07:53:55.925Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:53:55: [31m[2026-04-16T07:53:55.926Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:53:56: [31m[2026-04-16T07:53:56.930Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:53:56: [31m[2026-04-16T07:53:56.931Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:53:58: [31m[2026-04-16T07:53:58.035Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 16:53:58: [31m[2026-04-16T07:53:58.035Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:01:54: [31m[2026-04-16T08:01:54.632Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:01:54: [31m[2026-04-16T08:01:54.633Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:01:55: [31m[2026-04-16T08:01:55.652Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:01:55: [31m[2026-04-16T08:01:55.653Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:01:56: [31m[2026-04-16T08:01:56.674Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:01:56: [31m[2026-04-16T08:01:56.676Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:01:57: [31m[2026-04-16T08:01:57.685Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:01:57: [31m[2026-04-16T08:01:57.688Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:01:58: [31m[2026-04-16T08:01:58.711Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:01:58: [31m[2026-04-16T08:01:58.713Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:01:59: [31m[2026-04-16T08:01:59.728Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:01:59: [31m[2026-04-16T08:01:59.728Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:02:00: [31m[2026-04-16T08:02:00.833Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:02:00: [31m[2026-04-16T08:02:00.833Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:02:03: [31m[2026-04-16T08:02:03.829Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:02:03: [31m[2026-04-16T08:02:03.830Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:09:22: [31m[2026-04-16T08:09:22.114Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:09:22: [31m[2026-04-16T08:09:22.114Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:09:23: [31m[2026-04-16T08:09:23.131Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:09:23: [31m[2026-04-16T08:09:23.132Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:09:24: [31m[2026-04-16T08:09:24.144Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:09:24: [31m[2026-04-16T08:09:24.145Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:09:25: [31m[2026-04-16T08:09:25.163Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:09:25: [31m[2026-04-16T08:09:25.163Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:09:26: [31m[2026-04-16T08:09:26.172Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:09:26: [31m[2026-04-16T08:09:26.173Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:09:27: [31m[2026-04-16T08:09:27.179Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:09:27: [31m[2026-04-16T08:09:27.179Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:09:28: [31m[2026-04-16T08:09:28.284Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:09:28: [31m[2026-04-16T08:09:28.284Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:09:31: [31m[2026-04-16T08:09:31.272Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 17:09:31: [31m[2026-04-16T08:09:31.275Z] [ERROR] [queue] Worker 에러:[0m
+2026-04-16 18:23:21: [32m[2026-04-16T09:23:21.268Z] [INFO] [orchestrator] [cli_1776331375891] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘 SNS..."[0m
+2026-04-16 18:23:21: [32m[2026-04-16T09:23:21.271Z] [INFO] [orchestrator] [cli_1776331375891] → 마케팅 부서로 라우팅[0m
+2026-04-16 18:23:21: [33m[2026-04-16T09:23:21.587Z] [WARN] [orchestrator] [cli_1776331375891] API 오류 - 1000ms 후 재시도 (1/3)[0m
+2026-04-16 18:23:22: [33m[2026-04-16T09:23:22.892Z] [WARN] [orchestrator] [cli_1776331375891] API 오류 - 2000ms 후 재시도 (2/3)[0m
+2026-04-16 18:23:25: [33m[2026-04-16T09:23:25.174Z] [WARN] [orchestrator] [cli_1776331375891] API 오류 - 4000ms 후 재시도 (3/3)[0m
+2026-04-16 18:23:29: [31m[2026-04-16T09:23:29.504Z] [ERROR] [orchestrator] [cli_1776331375891] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca7CxfJiThpavd26wHyb5"}[0m
+2026-04-16 18:23:29: [31m[2026-04-16T09:23:29.505Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776331375891]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca7CxfJiThpavd26wHyb5"}
+2026-04-16 18:23:29: 태스크: 이번 주 인스타그램 포스팅 3개 작성해줘 SNS[0m
+2026-04-16 18:23:30: [31m[2026-04-16T09:23:30.723Z] [ERROR] [queue] ❌ Job 1 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca7CxfJiThpavd26wHyb5"}[0m

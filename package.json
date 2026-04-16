@@ -1,0 +1,33 @@
+{
+  "name": "ai-org",
+  "version": "1.0.0",
+  "description": "Claude Code 기반 100인 규모 AI 에이전트 조직 자동화 시스템",
+  "type": "module",
+  "main": "src/orchestrator/index.js",
+  "scripts": {
+    "start": "pm2 start ecosystem.config.cjs",
+    "stop": "pm2 stop all",
+    "restart": "pm2 restart all",
+    "logs": "pm2 logs",
+    "monit": "pm2 monit",
+    "dev": "node --watch src/orchestrator/index.js",
+    "dispatch": "node cli.js dispatch",
+    "status": "node cli.js status",
+    "stats": "node cli.js stats",
+    "setup": "node scripts/setup.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.36.3",
+    "bullmq": "^5.0.0",
+    "ioredis": "^5.3.2",
+    "node-cron": "^3.0.3"
+  },
+  "devDependencies": {
+    "pm2": "^5.3.1"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "author": "",
+  "license": "MIT"
+}
