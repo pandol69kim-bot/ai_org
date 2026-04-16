@@ -1,0 +1,15 @@
+{
+  "task_id": "cli_1776306529658",
+  "department": "marketing",
+  "task_content": "이번 주 인스타그램 포스팅 3개 작성해줘 SNS",
+  "status": "failed",
+  "checkpoint": {
+    "step": 0,
+    "total_steps": 3
+  },
+  "created_at": "2026-04-16T02:29:14.650Z",
+  "updated_at": "2026-04-16T02:29:22.859Z",
+  "step": 1,
+  "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ca6fP6agdTXM37bGfZbDb\"}",
+  "failed_at": "2026-04-16T02:29:22.859Z"
+}

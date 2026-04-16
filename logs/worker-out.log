@@ -1,0 +1,705 @@
+2026-04-16 11:14:11: [32m[2026-04-16T02:14:11.610Z] [INFO] [worker] ✅ Worker 준비 완료 (concurrency: 2, 분당 최대: 10)[0m
+2026-04-16 11:14:12: [32m[2026-04-16T02:14:12.385Z] [INFO] [worker] ✅ Worker 준비 완료 (concurrency: 2, 분당 최대: 10)[0m
+2026-04-16 11:15:13: [32m[2026-04-16T02:15:13.308Z] [INFO] [worker] [Worker] Job 1 처리 시작[0m
+2026-04-16 11:15:13: [32m[2026-04-16T02:15:13.309Z] [INFO] [orchestrator] [cli_1776305688658] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘..."[0m
+2026-04-16 11:15:13: [33m[2026-04-16T02:15:13.309Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:15:13: [32m[2026-04-16T02:15:13.309Z] [INFO] [orchestrator] [cli_1776305688658] → 경영지원 부서로 라우팅[0m
+2026-04-16 11:15:13: [33m[2026-04-16T02:15:13.313Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:15:13: [33m[2026-04-16T02:15:13.573Z] [WARN] [orchestrator] [cli_1776305688658] API 오류 - 1000ms 후 재시도 (1/3)[0m
+2026-04-16 11:15:14: [33m[2026-04-16T02:15:14.584Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:15:14: [33m[2026-04-16T02:15:14.812Z] [WARN] [orchestrator] [cli_1776305688658] API 오류 - 2000ms 후 재시도 (2/3)[0m
+2026-04-16 11:15:16: [33m[2026-04-16T02:15:16.820Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:15:17: [33m[2026-04-16T02:15:17.187Z] [WARN] [orchestrator] [cli_1776305688658] API 오류 - 4000ms 후 재시도 (3/3)[0m
+2026-04-16 11:15:21: [33m[2026-04-16T02:15:21.202Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:15:21: [31m[2026-04-16T02:15:21.591Z] [ERROR] [orchestrator] [cli_1776305688658] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6eK56um9N23m1dMqV4C"}[0m
+2026-04-16 11:15:21: [31m[2026-04-16T02:15:21.593Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776305688658]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6eK56um9N23m1dMqV4C"}
+태스크: 이번 주 인스타그램 포스팅 3개 작성해줘[0m
+2026-04-16 11:15:22: [31m[2026-04-16T02:15:22.796Z] [ERROR] [worker] ❌ Job 1 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6eK56um9N23m1dMqV4C"}[0m
+2026-04-16 11:15:22: [31m[2026-04-16T02:15:22.796Z] [ERROR] [queue] ❌ Job 1 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6eK56um9N23m1dMqV4C"}[0m
+2026-04-16 11:15:22: [31m[2026-04-16T02:15:22.797Z] [ERROR] [queue] ❌ Job 1 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6eK56um9N23m1dMqV4C"}[0m
+2026-04-16 11:21:47: [32m[2026-04-16T02:21:47.314Z] [INFO] [worker] [Worker] Job 2 처리 시작[0m
+2026-04-16 11:21:47: [32m[2026-04-16T02:21:47.314Z] [INFO] [orchestrator] [cli_1776306107273] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘..."[0m
+2026-04-16 11:21:47: [33m[2026-04-16T02:21:47.315Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:21:47: [32m[2026-04-16T02:21:47.315Z] [INFO] [orchestrator] [cli_1776306107273] → 경영지원 부서로 라우팅[0m
+2026-04-16 11:21:47: [33m[2026-04-16T02:21:47.320Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:21:47: [33m[2026-04-16T02:21:47.595Z] [WARN] [orchestrator] [cli_1776306107273] API 오류 - 1000ms 후 재시도 (1/3)[0m
+2026-04-16 11:21:48: [33m[2026-04-16T02:21:48.612Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:21:48: [33m[2026-04-16T02:21:48.837Z] [WARN] [orchestrator] [cli_1776306107273] API 오류 - 2000ms 후 재시도 (2/3)[0m
+2026-04-16 11:21:50: [33m[2026-04-16T02:21:50.853Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:21:51: [33m[2026-04-16T02:21:51.080Z] [WARN] [orchestrator] [cli_1776306107273] API 오류 - 4000ms 후 재시도 (3/3)[0m
+2026-04-16 11:21:55: [33m[2026-04-16T02:21:55.097Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:21:55: [31m[2026-04-16T02:21:55.373Z] [ERROR] [orchestrator] [cli_1776306107273] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6ep7ExNR88p9hwmNbP6"}[0m
+2026-04-16 11:21:55: [31m[2026-04-16T02:21:55.375Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776306107273]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6ep7ExNR88p9hwmNbP6"}
+태스크: 이번 주 인스타그램 포스팅 3개 작성해줘[0m
+2026-04-16 11:21:56: [31m[2026-04-16T02:21:56.562Z] [ERROR] [worker] ❌ Job 2 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6ep7ExNR88p9hwmNbP6"}[0m
+2026-04-16 11:21:58: [32m[2026-04-16T02:21:58.606Z] [INFO] [worker] [Worker] Job 2 처리 시작[0m
+2026-04-16 11:21:58: [32m[2026-04-16T02:21:58.606Z] [INFO] [orchestrator] [cli_1776306107273] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘..."[0m
+2026-04-16 11:21:58: [33m[2026-04-16T02:21:58.607Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:21:58: [32m[2026-04-16T02:21:58.607Z] [INFO] [orchestrator] [cli_1776306107273] → 경영지원 부서로 라우팅[0m
+2026-04-16 11:21:58: [33m[2026-04-16T02:21:58.609Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:21:58: [33m[2026-04-16T02:21:58.899Z] [WARN] [orchestrator] [cli_1776306107273] API 오류 - 1000ms 후 재시도 (1/3)[0m
+2026-04-16 11:21:59: [33m[2026-04-16T02:21:59.902Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:22:00: [33m[2026-04-16T02:22:00.127Z] [WARN] [orchestrator] [cli_1776306107273] API 오류 - 2000ms 후 재시도 (2/3)[0m
+2026-04-16 11:22:02: [33m[2026-04-16T02:22:02.144Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:22:02: [33m[2026-04-16T02:22:02.375Z] [WARN] [orchestrator] [cli_1776306107273] API 오류 - 4000ms 후 재시도 (3/3)[0m
+2026-04-16 11:22:06: [33m[2026-04-16T02:22:06.378Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:22:06: [31m[2026-04-16T02:22:06.602Z] [ERROR] [orchestrator] [cli_1776306107273] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6epwQtLvadx77b89BQE"}[0m
+2026-04-16 11:22:06: [31m[2026-04-16T02:22:06.604Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776306107273]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6epwQtLvadx77b89BQE"}
+태스크: 이번 주 인스타그램 포스팅 3개 작성해줘[0m
+2026-04-16 11:22:07: [31m[2026-04-16T02:22:07.701Z] [ERROR] [worker] ❌ Job 2 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6epwQtLvadx77b89BQE"}[0m
+2026-04-16 11:22:11: [32m[2026-04-16T02:22:11.763Z] [INFO] [worker] [Worker] Job 2 처리 시작[0m
+2026-04-16 11:22:11: [32m[2026-04-16T02:22:11.764Z] [INFO] [orchestrator] [cli_1776306107273] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘..."[0m
+2026-04-16 11:22:11: [33m[2026-04-16T02:22:11.764Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:22:11: [32m[2026-04-16T02:22:11.764Z] [INFO] [orchestrator] [cli_1776306107273] → 경영지원 부서로 라우팅[0m
+2026-04-16 11:22:11: [33m[2026-04-16T02:22:11.767Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:22:12: [33m[2026-04-16T02:22:12.014Z] [WARN] [orchestrator] [cli_1776306107273] API 오류 - 1000ms 후 재시도 (1/3)[0m
+2026-04-16 11:22:13: [33m[2026-04-16T02:22:13.017Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:22:13: [33m[2026-04-16T02:22:13.234Z] [WARN] [orchestrator] [cli_1776306107273] API 오류 - 2000ms 후 재시도 (2/3)[0m
+2026-04-16 11:22:15: [33m[2026-04-16T02:22:15.244Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:22:15: [33m[2026-04-16T02:22:15.463Z] [WARN] [orchestrator] [cli_1776306107273] API 오류 - 4000ms 후 재시도 (3/3)[0m
+2026-04-16 11:22:19: [33m[2026-04-16T02:22:19.477Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:22:19: [31m[2026-04-16T02:22:19.752Z] [ERROR] [orchestrator] [cli_1776306107273] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6equUaeyWTbf1V8DmWN"}[0m
+2026-04-16 11:22:19: [31m[2026-04-16T02:22:19.754Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776306107273]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6equUaeyWTbf1V8DmWN"}
+태스크: 이번 주 인스타그램 포스팅 3개 작성해줘[0m
+2026-04-16 11:22:20: [31m[2026-04-16T02:22:20.850Z] [ERROR] [worker] ❌ Job 2 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6equUaeyWTbf1V8DmWN"}[0m
+2026-04-16 11:22:20: [31m[2026-04-16T02:22:20.851Z] [ERROR] [queue] ❌ Job 2 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6equUaeyWTbf1V8DmWN"}[0m
+2026-04-16 11:22:20: [31m[2026-04-16T02:22:20.851Z] [ERROR] [queue] ❌ Job 2 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6equUaeyWTbf1V8DmWN"}[0m
+2026-04-16 11:22:45: [32m[2026-04-16T02:22:45.620Z] [INFO] [worker] ✅ Worker 준비 완료 (concurrency: 2, 분당 최대: 10)[0m
+2026-04-16 11:22:46: [32m[2026-04-16T02:22:46.021Z] [INFO] [worker] ✅ Worker 준비 완료 (concurrency: 2, 분당 최대: 10)[0m
+2026-04-16 11:23:16: [32m[2026-04-16T02:23:16.981Z] [INFO] [worker] [Worker] Job 3 처리 시작[0m
+2026-04-16 11:23:16: [32m[2026-04-16T02:23:16.982Z] [INFO] [orchestrator] [cli_1776306171994] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘..."[0m
+2026-04-16 11:23:16: [33m[2026-04-16T02:23:16.982Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:23:16: [32m[2026-04-16T02:23:16.982Z] [INFO] [orchestrator] [cli_1776306171994] → 경영지원 부서로 라우팅[0m
+2026-04-16 11:23:16: [33m[2026-04-16T02:23:16.987Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:23:17: [33m[2026-04-16T02:23:17.254Z] [WARN] [orchestrator] [cli_1776306171994] API 오류 - 1000ms 후 재시도 (1/3)[0m
+2026-04-16 11:23:18: [33m[2026-04-16T02:23:18.266Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:23:18: [33m[2026-04-16T02:23:18.720Z] [WARN] [orchestrator] [cli_1776306171994] API 오류 - 2000ms 후 재시도 (2/3)[0m
+2026-04-16 11:23:20: [33m[2026-04-16T02:23:20.729Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:23:21: [33m[2026-04-16T02:23:21.129Z] [WARN] [orchestrator] [cli_1776306171994] API 오류 - 4000ms 후 재시도 (3/3)[0m
+2026-04-16 11:23:25: [33m[2026-04-16T02:23:25.146Z] [WARN] [orchestrator] 라우팅 규칙 미매칭 - management로 기본 라우팅[0m
+2026-04-16 11:23:25: [31m[2026-04-16T02:23:25.376Z] [ERROR] [orchestrator] [cli_1776306171994] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6evkB8LgHNx6SDCvyFQ"}[0m
+2026-04-16 11:23:25: [31m[2026-04-16T02:23:25.378Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776306171994]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6evkB8LgHNx6SDCvyFQ"}
+태스크: 이번 주 인스타그램 포스팅 3개 작성해줘[0m
+2026-04-16 11:23:26: [31m[2026-04-16T02:23:26.627Z] [ERROR] [queue] ❌ Job 3 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6evkB8LgHNx6SDCvyFQ"}[0m
+2026-04-16 11:23:26: [31m[2026-04-16T02:23:26.623Z] [ERROR] [queue] ❌ Job 3 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6evkB8LgHNx6SDCvyFQ"}[0m
+2026-04-16 11:23:26: [31m[2026-04-16T02:23:26.627Z] [ERROR] [worker] ❌ Job 3 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6evkB8LgHNx6SDCvyFQ"}[0m
+2026-04-16 11:25:24: [32m[2026-04-16T02:25:24.670Z] [INFO] [worker] ✅ Worker 준비 완료 (concurrency: 2, 분당 최대: 10)[0m
+2026-04-16 11:25:25: [32m[2026-04-16T02:25:25.030Z] [INFO] [worker] ✅ Worker 준비 완료 (concurrency: 2, 분당 최대: 10)[0m
+2026-04-16 11:26:07: [31m[2026-04-16T02:26:07.136Z] [ERROR] [queue] ❌ Job 4 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6f8at7Wc3uU3LDt3uQ1"}[0m
+2026-04-16 11:26:07: [31m[2026-04-16T02:26:07.142Z] [ERROR] [queue] ❌ Job 4 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6f8at7Wc3uU3LDt3uQ1"}[0m
+2026-04-16 11:28:49: [32m[2026-04-16T02:28:49.699Z] [INFO] [worker] [Worker] Job 5 처리 시작[0m
+2026-04-16 11:28:49: [32m[2026-04-16T02:28:49.699Z] [INFO] [orchestrator] [cli_1776306529658] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘 SNS..."[0m
+2026-04-16 11:28:49: [32m[2026-04-16T02:28:49.699Z] [INFO] [orchestrator] [cli_1776306529658] → 마케팅 부서로 라우팅[0m
+2026-04-16 11:28:49: [33m[2026-04-16T02:28:49.990Z] [WARN] [orchestrator] [cli_1776306529658] API 오류 - 1000ms 후 재시도 (1/3)[0m
+2026-04-16 11:28:51: [33m[2026-04-16T02:28:51.219Z] [WARN] [orchestrator] [cli_1776306529658] API 오류 - 2000ms 후 재시도 (2/3)[0m
+2026-04-16 11:28:53: [33m[2026-04-16T02:28:53.454Z] [WARN] [orchestrator] [cli_1776306529658] API 오류 - 4000ms 후 재시도 (3/3)[0m
+2026-04-16 11:28:57: [31m[2026-04-16T02:28:57.808Z] [ERROR] [orchestrator] [cli_1776306529658] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6fMFUAefgboh3KQBQmF"}[0m
+2026-04-16 11:28:57: [31m[2026-04-16T02:28:57.810Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776306529658]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6fMFUAefgboh3KQBQmF"}
+태스크: 이번 주 인스타그램 포스팅 3개 작성해줘 SNS[0m
+2026-04-16 11:28:59: [31m[2026-04-16T02:28:59.119Z] [ERROR] [worker] ❌ Job 5 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6fMFUAefgboh3KQBQmF"}[0m
+2026-04-16 11:29:23: [31m[2026-04-16T02:29:23.959Z] [ERROR] [queue] ❌ Job 5 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6fP6agdTXM37bGfZbDb"}[0m
+2026-04-16 11:29:23: [31m[2026-04-16T02:29:23.960Z] [ERROR] [queue] ❌ Job 5 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6fP6agdTXM37bGfZbDb"}[0m
+2026-04-16 11:57:50: [32m[2026-04-16T02:57:50.904Z] [INFO] [worker] ✅ Worker 준비 완료 (concurrency: 2, 분당 최대: 10)[0m
+2026-04-16 11:57:51: [32m[2026-04-16T02:57:51.328Z] [INFO] [worker] ✅ Worker 준비 완료 (concurrency: 2, 분당 최대: 10)[0m
+2026-04-16 11:58:34: [31m[2026-04-16T02:58:34.241Z] [ERROR] [queue] ❌ Job 6 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6hc7KS62NBGk9rLpvMN"}[0m
+2026-04-16 11:58:34: [31m[2026-04-16T02:58:34.241Z] [ERROR] [queue] ❌ Job 6 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6hc7KS62NBGk9rLpvMN"}[0m
+2026-04-16 13:22:34: [31m[2026-04-16T04:22:34.925Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:34: [31m[2026-04-16T04:22:34.926Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:34: [31m[2026-04-16T04:22:34.938Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:34: [31m[2026-04-16T04:22:34.939Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:35: [31m[2026-04-16T04:22:35.927Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:35: [31m[2026-04-16T04:22:35.930Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:35: [31m[2026-04-16T04:22:35.943Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:35: [31m[2026-04-16T04:22:35.945Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:36: [31m[2026-04-16T04:22:36.948Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:36: [31m[2026-04-16T04:22:36.949Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:36: [31m[2026-04-16T04:22:36.961Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:36: [31m[2026-04-16T04:22:36.962Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:37: [31m[2026-04-16T04:22:37.966Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:37: [31m[2026-04-16T04:22:37.967Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:37: [31m[2026-04-16T04:22:37.967Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:37: [31m[2026-04-16T04:22:37.968Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:38: [31m[2026-04-16T04:22:38.985Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:38: [31m[2026-04-16T04:22:38.986Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:38: [31m[2026-04-16T04:22:38.986Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:38: [31m[2026-04-16T04:22:38.986Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:40: [31m[2026-04-16T04:22:40.093Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:40: [31m[2026-04-16T04:22:40.094Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:40: [31m[2026-04-16T04:22:40.094Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:40: [31m[2026-04-16T04:22:40.094Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:43: [31m[2026-04-16T04:22:43.094Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:43: [31m[2026-04-16T04:22:43.095Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:43: [31m[2026-04-16T04:22:43.096Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:43: [31m[2026-04-16T04:22:43.097Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:51: [31m[2026-04-16T04:22:51.206Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:51: [31m[2026-04-16T04:22:51.207Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:51: [31m[2026-04-16T04:22:51.209Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:22:51: [31m[2026-04-16T04:22:51.209Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:23:11: [31m[2026-04-16T04:23:11.232Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:23:11: [31m[2026-04-16T04:23:11.232Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:23:11: [31m[2026-04-16T04:23:11.237Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:23:11: [31m[2026-04-16T04:23:11.238Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:23:31: [31m[2026-04-16T04:23:31.245Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:23:31: [31m[2026-04-16T04:23:31.245Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:23:31: [31m[2026-04-16T04:23:31.245Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:23:31: [31m[2026-04-16T04:23:31.245Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:23:51: [31m[2026-04-16T04:23:51.263Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:23:51: [31m[2026-04-16T04:23:51.264Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:23:51: [31m[2026-04-16T04:23:51.264Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:23:51: [31m[2026-04-16T04:23:51.265Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:24:11: [31m[2026-04-16T04:24:11.281Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:24:11: [31m[2026-04-16T04:24:11.281Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:24:11: [31m[2026-04-16T04:24:11.282Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:24:11: [31m[2026-04-16T04:24:11.282Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:24:31: [31m[2026-04-16T04:24:31.285Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:24:31: [31m[2026-04-16T04:24:31.286Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:24:31: [31m[2026-04-16T04:24:31.285Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:24:31: [31m[2026-04-16T04:24:31.286Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:24:51: [31m[2026-04-16T04:24:51.299Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:24:51: [31m[2026-04-16T04:24:51.299Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:24:51: [31m[2026-04-16T04:24:51.300Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:24:51: [31m[2026-04-16T04:24:51.301Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:25:11: [31m[2026-04-16T04:25:11.307Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:25:11: [31m[2026-04-16T04:25:11.307Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:25:11: [31m[2026-04-16T04:25:11.308Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:25:11: [31m[2026-04-16T04:25:11.308Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:25:31: [31m[2026-04-16T04:25:31.319Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:25:31: [31m[2026-04-16T04:25:31.320Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:25:31: [31m[2026-04-16T04:25:31.319Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:25:31: [31m[2026-04-16T04:25:31.320Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:25:51: [31m[2026-04-16T04:25:51.336Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:25:51: [31m[2026-04-16T04:25:51.336Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:25:51: [31m[2026-04-16T04:25:51.336Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:25:51: [31m[2026-04-16T04:25:51.337Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:26:11: [31m[2026-04-16T04:26:11.346Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:26:11: [31m[2026-04-16T04:26:11.347Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:26:11: [31m[2026-04-16T04:26:11.347Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:26:11: [31m[2026-04-16T04:26:11.347Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:26:31: [31m[2026-04-16T04:26:31.353Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:26:31: [31m[2026-04-16T04:26:31.354Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:26:31: [31m[2026-04-16T04:26:31.354Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:26:31: [31m[2026-04-16T04:26:31.354Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:26:31: [31m[2026-04-16T04:26:31.357Z] [ERROR] [worker] Worker 내부 오류: Reached the max retries per request limit (which is 20). Refer to "maxRetriesPerRequest" option for details.[0m
+2026-04-16 13:26:31: [31m[2026-04-16T04:26:31.357Z] [ERROR] [worker] Worker 내부 오류: Reached the max retries per request limit (which is 20). Refer to "maxRetriesPerRequest" option for details.[0m
+2026-04-16 13:26:51: [31m[2026-04-16T04:26:51.366Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:26:51: [31m[2026-04-16T04:26:51.366Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:26:51: [31m[2026-04-16T04:26:51.367Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:26:51: [31m[2026-04-16T04:26:51.367Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:27:11: [31m[2026-04-16T04:27:11.382Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:27:11: [31m[2026-04-16T04:27:11.382Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:27:11: [31m[2026-04-16T04:27:11.382Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:27:11: [31m[2026-04-16T04:27:11.382Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:27:31: [31m[2026-04-16T04:27:31.400Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:27:31: [31m[2026-04-16T04:27:31.400Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:27:31: [31m[2026-04-16T04:27:31.400Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:27:31: [31m[2026-04-16T04:27:31.401Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:27:51: [31m[2026-04-16T04:27:51.415Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:27:51: [31m[2026-04-16T04:27:51.416Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:27:51: [31m[2026-04-16T04:27:51.417Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:27:51: [31m[2026-04-16T04:27:51.417Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:28:11: [31m[2026-04-16T04:28:11.427Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:28:11: [31m[2026-04-16T04:28:11.428Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:28:11: [31m[2026-04-16T04:28:11.428Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:28:11: [31m[2026-04-16T04:28:11.428Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:28:31: [31m[2026-04-16T04:28:31.437Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:28:31: [31m[2026-04-16T04:28:31.438Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:28:31: [31m[2026-04-16T04:28:31.438Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:28:31: [31m[2026-04-16T04:28:31.438Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:28:51: [31m[2026-04-16T04:28:51.450Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:28:51: [31m[2026-04-16T04:28:51.450Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:28:51: [31m[2026-04-16T04:28:51.450Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:28:51: [31m[2026-04-16T04:28:51.450Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:29:11: [31m[2026-04-16T04:29:11.455Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:29:11: [31m[2026-04-16T04:29:11.456Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:29:11: [31m[2026-04-16T04:29:11.456Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:29:11: [31m[2026-04-16T04:29:11.455Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:29:31: [31m[2026-04-16T04:29:31.471Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:29:31: [31m[2026-04-16T04:29:31.471Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:29:31: [31m[2026-04-16T04:29:31.472Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:29:31: [31m[2026-04-16T04:29:31.472Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:29:51: [31m[2026-04-16T04:29:51.487Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:29:51: [31m[2026-04-16T04:29:51.488Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:29:51: [31m[2026-04-16T04:29:51.488Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:29:51: [31m[2026-04-16T04:29:51.489Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:30:11: [31m[2026-04-16T04:30:11.503Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:30:11: [31m[2026-04-16T04:30:11.503Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:30:11: [31m[2026-04-16T04:30:11.504Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:30:11: [31m[2026-04-16T04:30:11.503Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:30:31: [31m[2026-04-16T04:30:31.516Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:30:31: [31m[2026-04-16T04:30:31.516Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:30:31: [31m[2026-04-16T04:30:31.517Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:30:31: [31m[2026-04-16T04:30:31.517Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:30:51: [31m[2026-04-16T04:30:51.537Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:30:51: [31m[2026-04-16T04:30:51.537Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:30:51: [31m[2026-04-16T04:30:51.540Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:30:51: [31m[2026-04-16T04:30:51.541Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:31:11: [31m[2026-04-16T04:31:11.554Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:31:11: [31m[2026-04-16T04:31:11.555Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:31:11: [31m[2026-04-16T04:31:11.554Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:31:11: [31m[2026-04-16T04:31:11.556Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:31:31: [31m[2026-04-16T04:31:31.569Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:31:31: [31m[2026-04-16T04:31:31.569Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:31:31: [31m[2026-04-16T04:31:31.570Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:31:31: [31m[2026-04-16T04:31:31.570Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:31:51: [31m[2026-04-16T04:31:51.584Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:31:51: [31m[2026-04-16T04:31:51.584Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:31:51: [31m[2026-04-16T04:31:51.585Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:31:51: [31m[2026-04-16T04:31:51.585Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:32:11: [31m[2026-04-16T04:32:11.594Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:32:11: [31m[2026-04-16T04:32:11.594Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:32:11: [31m[2026-04-16T04:32:11.595Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:32:11: [31m[2026-04-16T04:32:11.595Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:32:31: [31m[2026-04-16T04:32:31.600Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:32:31: [31m[2026-04-16T04:32:31.601Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:32:31: [31m[2026-04-16T04:32:31.601Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:32:31: [31m[2026-04-16T04:32:31.601Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:32:51: [31m[2026-04-16T04:32:51.611Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:32:51: [31m[2026-04-16T04:32:51.611Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:32:51: [31m[2026-04-16T04:32:51.612Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:32:51: [31m[2026-04-16T04:32:51.611Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:33:11: [31m[2026-04-16T04:33:11.630Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:33:11: [31m[2026-04-16T04:33:11.632Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:33:11: [31m[2026-04-16T04:33:11.632Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:33:11: [31m[2026-04-16T04:33:11.633Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:33:31: [31m[2026-04-16T04:33:31.639Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:33:31: [31m[2026-04-16T04:33:31.640Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:33:31: [31m[2026-04-16T04:33:31.640Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:33:31: [31m[2026-04-16T04:33:31.640Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:33:31: [31m[2026-04-16T04:33:31.641Z] [ERROR] [worker] Worker 내부 오류: Reached the max retries per request limit (which is 20). Refer to "maxRetriesPerRequest" option for details.[0m
+2026-04-16 13:33:31: [31m[2026-04-16T04:33:31.641Z] [ERROR] [worker] Worker 내부 오류: Reached the max retries per request limit (which is 20). Refer to "maxRetriesPerRequest" option for details.[0m
+2026-04-16 13:33:51: [31m[2026-04-16T04:33:51.656Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:33:51: [31m[2026-04-16T04:33:51.657Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:33:51: [31m[2026-04-16T04:33:51.658Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:33:51: [31m[2026-04-16T04:33:51.657Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:34:11: [31m[2026-04-16T04:34:11.673Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:34:11: [31m[2026-04-16T04:34:11.674Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:34:11: [31m[2026-04-16T04:34:11.676Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:34:11: [31m[2026-04-16T04:34:11.678Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:34:31: [31m[2026-04-16T04:34:31.680Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:34:31: [31m[2026-04-16T04:34:31.680Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:34:31: [31m[2026-04-16T04:34:31.695Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:34:31: [31m[2026-04-16T04:34:31.697Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:17: [31m[2026-04-16T04:42:17.877Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:17: [31m[2026-04-16T04:42:17.892Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:17: [31m[2026-04-16T04:42:17.893Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:17: [31m[2026-04-16T04:42:17.894Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:18: [31m[2026-04-16T04:42:18.892Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:18: [31m[2026-04-16T04:42:18.893Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:18: [31m[2026-04-16T04:42:18.908Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:18: [31m[2026-04-16T04:42:18.908Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:19: [31m[2026-04-16T04:42:19.909Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:19: [31m[2026-04-16T04:42:19.910Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:19: [31m[2026-04-16T04:42:19.924Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:19: [31m[2026-04-16T04:42:19.925Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:20: [31m[2026-04-16T04:42:20.926Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:20: [31m[2026-04-16T04:42:20.927Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:20: [31m[2026-04-16T04:42:20.942Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:20: [31m[2026-04-16T04:42:20.942Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:21: [31m[2026-04-16T04:42:21.940Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:21: [31m[2026-04-16T04:42:21.941Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:21: [31m[2026-04-16T04:42:21.954Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:21: [31m[2026-04-16T04:42:21.955Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:23: [31m[2026-04-16T04:42:23.054Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:23: [31m[2026-04-16T04:42:23.054Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:23: [31m[2026-04-16T04:42:23.068Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:23: [31m[2026-04-16T04:42:23.069Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:26: [31m[2026-04-16T04:42:26.048Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:26: [31m[2026-04-16T04:42:26.050Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:26: [31m[2026-04-16T04:42:26.065Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:26: [31m[2026-04-16T04:42:26.065Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:34: [31m[2026-04-16T04:42:34.161Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:34: [31m[2026-04-16T04:42:34.161Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:34: [31m[2026-04-16T04:42:34.176Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:34: [31m[2026-04-16T04:42:34.177Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:54: [31m[2026-04-16T04:42:54.178Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:54: [31m[2026-04-16T04:42:54.178Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:54: [31m[2026-04-16T04:42:54.194Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:42:54: [31m[2026-04-16T04:42:54.195Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:43:14: [31m[2026-04-16T04:43:14.182Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:43:14: [31m[2026-04-16T04:43:14.182Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:43:14: [31m[2026-04-16T04:43:14.214Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:43:14: [31m[2026-04-16T04:43:14.215Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:47:58: [31m[2026-04-16T04:47:58.470Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:47:58: [31m[2026-04-16T04:47:58.470Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:47:58: [31m[2026-04-16T04:47:58.473Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:47:58: [31m[2026-04-16T04:47:58.473Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:47:59: [31m[2026-04-16T04:47:59.484Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:47:59: [31m[2026-04-16T04:47:59.485Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:47:59: [31m[2026-04-16T04:47:59.489Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:47:59: [31m[2026-04-16T04:47:59.489Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:00: [31m[2026-04-16T04:48:00.496Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:00: [31m[2026-04-16T04:48:00.496Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:00: [31m[2026-04-16T04:48:00.499Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:00: [31m[2026-04-16T04:48:00.499Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:01: [31m[2026-04-16T04:48:01.500Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:01: [31m[2026-04-16T04:48:01.500Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:01: [31m[2026-04-16T04:48:01.516Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:01: [31m[2026-04-16T04:48:01.520Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:02: [31m[2026-04-16T04:48:02.516Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:02: [31m[2026-04-16T04:48:02.516Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:02: [31m[2026-04-16T04:48:02.532Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:02: [31m[2026-04-16T04:48:02.533Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:03: [31m[2026-04-16T04:48:03.520Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:03: [31m[2026-04-16T04:48:03.520Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:03: [31m[2026-04-16T04:48:03.549Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:03: [31m[2026-04-16T04:48:03.550Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:04: [31m[2026-04-16T04:48:04.627Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:04: [31m[2026-04-16T04:48:04.627Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:04: [31m[2026-04-16T04:48:04.656Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:04: [31m[2026-04-16T04:48:04.656Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:07: [31m[2026-04-16T04:48:07.611Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:07: [31m[2026-04-16T04:48:07.611Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:07: [31m[2026-04-16T04:48:07.641Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:07: [31m[2026-04-16T04:48:07.642Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:15: [31m[2026-04-16T04:48:15.726Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:15: [31m[2026-04-16T04:48:15.726Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:15: [31m[2026-04-16T04:48:15.757Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:15: [31m[2026-04-16T04:48:15.758Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:35: [31m[2026-04-16T04:48:35.737Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:35: [31m[2026-04-16T04:48:35.738Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:35: [31m[2026-04-16T04:48:35.769Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:35: [31m[2026-04-16T04:48:35.770Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:55: [31m[2026-04-16T04:48:55.754Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:55: [31m[2026-04-16T04:48:55.754Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:55: [31m[2026-04-16T04:48:55.783Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:48:55: [31m[2026-04-16T04:48:55.785Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:49:15: [31m[2026-04-16T04:49:15.776Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:49:15: [31m[2026-04-16T04:49:15.777Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:49:15: [31m[2026-04-16T04:49:15.790Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:49:15: [31m[2026-04-16T04:49:15.791Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:49:35: [31m[2026-04-16T04:49:35.781Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:49:35: [31m[2026-04-16T04:49:35.781Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:49:35: [31m[2026-04-16T04:49:35.796Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:49:35: [31m[2026-04-16T04:49:35.797Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:49:55: [31m[2026-04-16T04:49:55.800Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:49:55: [31m[2026-04-16T04:49:55.800Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:49:55: [31m[2026-04-16T04:49:55.814Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:49:55: [31m[2026-04-16T04:49:55.815Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:50:15: [31m[2026-04-16T04:50:15.812Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:50:15: [31m[2026-04-16T04:50:15.812Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:50:15: [31m[2026-04-16T04:50:15.827Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:50:15: [31m[2026-04-16T04:50:15.827Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:50:35: [31m[2026-04-16T04:50:35.821Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:50:35: [31m[2026-04-16T04:50:35.821Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:50:35: [31m[2026-04-16T04:50:35.841Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 13:50:35: [31m[2026-04-16T04:50:35.842Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:11:11: [31m[2026-04-16T05:11:11.194Z] [ERROR] [worker] Worker 내부 오류: read ECONNRESET[0m
+2026-04-16 14:11:11: [31m[2026-04-16T05:11:11.205Z] [ERROR] [worker] Worker 내부 오류: read ECONNRESET[0m
+2026-04-16 14:11:11: [31m[2026-04-16T05:11:11.206Z] [ERROR] [worker] Worker 내부 오류: read ECONNRESET[0m
+2026-04-16 14:11:11: [31m[2026-04-16T05:11:11.207Z] [ERROR] [worker] Worker 내부 오류: read ECONNRESET[0m
+2026-04-16 14:11:12: [31m[2026-04-16T05:11:12.206Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:11:12: [31m[2026-04-16T05:11:12.207Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:11:12: [31m[2026-04-16T05:11:12.222Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:11:12: [31m[2026-04-16T05:11:12.223Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:11:13: [31m[2026-04-16T05:11:13.218Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:11:13: [31m[2026-04-16T05:11:13.222Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:11:13: [31m[2026-04-16T05:11:13.231Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:11:13: [31m[2026-04-16T05:11:13.232Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:11:14: [31m[2026-04-16T05:11:14.230Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:11:14: [31m[2026-04-16T05:11:14.231Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:11:14: [31m[2026-04-16T05:11:14.245Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:11:14: [31m[2026-04-16T05:11:14.245Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:11:15: [31m[2026-04-16T05:11:15.259Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:11:15: [31m[2026-04-16T05:11:15.262Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:11:15: [31m[2026-04-16T05:11:15.266Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:11:15: [31m[2026-04-16T05:11:15.266Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:11:16: [31m[2026-04-16T05:11:16.365Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:11:16: [31m[2026-04-16T05:11:16.366Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:11:16: [31m[2026-04-16T05:11:16.382Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:11:16: [31m[2026-04-16T05:11:16.382Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:11:19: [31m[2026-04-16T05:11:19.365Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:11:19: [31m[2026-04-16T05:11:19.366Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:11:19: [31m[2026-04-16T05:11:19.378Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:11:19: [31m[2026-04-16T05:11:19.378Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:17:58: [31m[2026-04-16T05:17:58.373Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:17:58: [31m[2026-04-16T05:17:58.373Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:17:58: [31m[2026-04-16T05:17:58.373Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:17:58: [31m[2026-04-16T05:17:58.375Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:17:59: [31m[2026-04-16T05:17:59.389Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:17:59: [31m[2026-04-16T05:17:59.390Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:17:59: [31m[2026-04-16T05:17:59.391Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:17:59: [31m[2026-04-16T05:17:59.392Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:00: [31m[2026-04-16T05:18:00.406Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:00: [31m[2026-04-16T05:18:00.407Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:00: [31m[2026-04-16T05:18:00.406Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:00: [31m[2026-04-16T05:18:00.408Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:01: [31m[2026-04-16T05:18:01.424Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:01: [31m[2026-04-16T05:18:01.425Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:01: [31m[2026-04-16T05:18:01.425Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:01: [31m[2026-04-16T05:18:01.425Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:02: [31m[2026-04-16T05:18:02.440Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:02: [31m[2026-04-16T05:18:02.441Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:02: [31m[2026-04-16T05:18:02.441Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:02: [31m[2026-04-16T05:18:02.441Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:03: [31m[2026-04-16T05:18:03.451Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:03: [31m[2026-04-16T05:18:03.452Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:03: [31m[2026-04-16T05:18:03.452Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:03: [31m[2026-04-16T05:18:03.452Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:04: [31m[2026-04-16T05:18:04.563Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:04: [31m[2026-04-16T05:18:04.563Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:04: [31m[2026-04-16T05:18:04.564Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:04: [31m[2026-04-16T05:18:04.563Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:07: [31m[2026-04-16T05:18:07.560Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:07: [31m[2026-04-16T05:18:07.561Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:07: [31m[2026-04-16T05:18:07.561Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:07: [31m[2026-04-16T05:18:07.562Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:15: [31m[2026-04-16T05:18:15.668Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:15: [31m[2026-04-16T05:18:15.668Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:15: [31m[2026-04-16T05:18:15.683Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:15: [31m[2026-04-16T05:18:15.684Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:35: [31m[2026-04-16T05:18:35.685Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:35: [31m[2026-04-16T05:18:35.686Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:35: [31m[2026-04-16T05:18:35.701Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:35: [31m[2026-04-16T05:18:35.702Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:55: [31m[2026-04-16T05:18:55.703Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:55: [31m[2026-04-16T05:18:55.704Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:55: [31m[2026-04-16T05:18:55.719Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:18:55: [31m[2026-04-16T05:18:55.720Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:31:38: [31m[2026-04-16T05:31:38.915Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:31:38: [31m[2026-04-16T05:31:38.928Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:31:38: [31m[2026-04-16T05:31:38.964Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:31:38: [31m[2026-04-16T05:31:38.963Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:31:39: [31m[2026-04-16T05:31:39.927Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:31:39: [31m[2026-04-16T05:31:39.944Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:31:39: [31m[2026-04-16T05:31:39.976Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:31:39: [31m[2026-04-16T05:31:39.976Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:31:40: [31m[2026-04-16T05:31:40.930Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:31:40: [31m[2026-04-16T05:31:40.951Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:31:40: [31m[2026-04-16T05:31:40.992Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:31:40: [31m[2026-04-16T05:31:40.992Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:31:41: [31m[2026-04-16T05:31:41.946Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:31:41: [31m[2026-04-16T05:31:41.968Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:31:41: [31m[2026-04-16T05:31:41.999Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:31:41: [31m[2026-04-16T05:31:41.999Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:31:42: [31m[2026-04-16T05:31:42.963Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:31:42: [31m[2026-04-16T05:31:42.980Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:31:43: [31m[2026-04-16T05:31:43.005Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:31:43: [31m[2026-04-16T05:31:43.006Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:31:44: [31m[2026-04-16T05:31:44.076Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:31:44: [31m[2026-04-16T05:31:44.091Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:31:44: [31m[2026-04-16T05:31:44.108Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:31:44: [31m[2026-04-16T05:31:44.109Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:31:47: [31m[2026-04-16T05:31:47.228Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:31:47: [31m[2026-04-16T05:31:47.232Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:31:47: [31m[2026-04-16T05:31:47.272Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 14:31:47: [31m[2026-04-16T05:31:47.281Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 15:41:10: [31m[2026-04-16T06:41:10.815Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 15:41:10: [31m[2026-04-16T06:41:10.817Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 15:41:10: [31m[2026-04-16T06:41:10.833Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 15:41:10: [31m[2026-04-16T06:41:10.834Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 15:41:11: [31m[2026-04-16T06:41:11.825Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 15:41:11: [31m[2026-04-16T06:41:11.826Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 15:41:11: [31m[2026-04-16T06:41:11.843Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 15:41:11: [31m[2026-04-16T06:41:11.843Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 15:41:12: [31m[2026-04-16T06:41:12.832Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 15:41:12: [31m[2026-04-16T06:41:12.833Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 15:41:12: [31m[2026-04-16T06:41:12.848Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 15:41:12: [31m[2026-04-16T06:41:12.848Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 15:41:13: [31m[2026-04-16T06:41:13.841Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 15:41:13: [31m[2026-04-16T06:41:13.842Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 15:41:13: [31m[2026-04-16T06:41:13.854Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 15:41:13: [31m[2026-04-16T06:41:13.854Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 15:41:14: [31m[2026-04-16T06:41:14.859Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 15:41:14: [31m[2026-04-16T06:41:14.860Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 15:41:14: [31m[2026-04-16T06:41:14.861Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 15:41:14: [31m[2026-04-16T06:41:14.862Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 15:41:15: [31m[2026-04-16T06:41:15.969Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 15:41:15: [31m[2026-04-16T06:41:15.970Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 15:41:15: [31m[2026-04-16T06:41:15.971Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 15:41:15: [31m[2026-04-16T06:41:15.972Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:03: [31m[2026-04-16T07:07:03.134Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:03: [31m[2026-04-16T07:07:03.135Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:03: [31m[2026-04-16T07:07:03.138Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:03: [31m[2026-04-16T07:07:03.140Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:04: [31m[2026-04-16T07:07:04.152Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:04: [31m[2026-04-16T07:07:04.154Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:04: [31m[2026-04-16T07:07:04.154Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:04: [31m[2026-04-16T07:07:04.158Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:05: [31m[2026-04-16T07:07:05.165Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:05: [31m[2026-04-16T07:07:05.167Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:05: [31m[2026-04-16T07:07:05.170Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:05: [31m[2026-04-16T07:07:05.170Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:06: [31m[2026-04-16T07:07:06.182Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:06: [31m[2026-04-16T07:07:06.183Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:06: [31m[2026-04-16T07:07:06.185Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:06: [31m[2026-04-16T07:07:06.186Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:07: [31m[2026-04-16T07:07:07.189Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:07: [31m[2026-04-16T07:07:07.190Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:07: [31m[2026-04-16T07:07:07.211Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:07: [31m[2026-04-16T07:07:07.212Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:08: [31m[2026-04-16T07:07:08.195Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:08: [31m[2026-04-16T07:07:08.196Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:08: [31m[2026-04-16T07:07:08.227Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:08: [31m[2026-04-16T07:07:08.227Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:09: [31m[2026-04-16T07:07:09.299Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:09: [31m[2026-04-16T07:07:09.300Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:09: [31m[2026-04-16T07:07:09.331Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:09: [31m[2026-04-16T07:07:09.331Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:12: [31m[2026-04-16T07:07:12.293Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:12: [31m[2026-04-16T07:07:12.293Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:12: [31m[2026-04-16T07:07:12.329Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:12: [31m[2026-04-16T07:07:12.330Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:20: [31m[2026-04-16T07:07:20.414Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:20: [31m[2026-04-16T07:07:20.418Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:20: [31m[2026-04-16T07:07:20.436Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:20: [31m[2026-04-16T07:07:20.437Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:40: [31m[2026-04-16T07:07:40.435Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:40: [31m[2026-04-16T07:07:40.435Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:40: [31m[2026-04-16T07:07:40.451Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:07:40: [31m[2026-04-16T07:07:40.451Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:03: [31m[2026-04-16T07:35:03.688Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:03: [31m[2026-04-16T07:35:03.695Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:03: [31m[2026-04-16T07:35:03.709Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:03: [31m[2026-04-16T07:35:03.709Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:04: [31m[2026-04-16T07:35:04.700Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:04: [31m[2026-04-16T07:35:04.702Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:04: [31m[2026-04-16T07:35:04.720Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:04: [31m[2026-04-16T07:35:04.721Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:05: [31m[2026-04-16T07:35:05.727Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:05: [31m[2026-04-16T07:35:05.730Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:05: [31m[2026-04-16T07:35:05.769Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:05: [31m[2026-04-16T07:35:05.772Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:06: [31m[2026-04-16T07:35:06.765Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:06: [31m[2026-04-16T07:35:06.766Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:06: [31m[2026-04-16T07:35:06.785Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:06: [31m[2026-04-16T07:35:06.786Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:07: [31m[2026-04-16T07:35:07.781Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:07: [31m[2026-04-16T07:35:07.781Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:07: [31m[2026-04-16T07:35:07.798Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:07: [31m[2026-04-16T07:35:07.799Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:08: [31m[2026-04-16T07:35:08.890Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:08: [31m[2026-04-16T07:35:08.890Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:08: [31m[2026-04-16T07:35:08.907Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:08: [31m[2026-04-16T07:35:08.907Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:11: [31m[2026-04-16T07:35:11.880Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:11: [31m[2026-04-16T07:35:11.881Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:11: [31m[2026-04-16T07:35:11.897Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:11: [31m[2026-04-16T07:35:11.898Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:20: [31m[2026-04-16T07:35:20.001Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:20: [31m[2026-04-16T07:35:20.001Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:20: [31m[2026-04-16T07:35:20.022Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:20: [31m[2026-04-16T07:35:20.022Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:40: [31m[2026-04-16T07:35:40.017Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:40: [31m[2026-04-16T07:35:40.017Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:40: [31m[2026-04-16T07:35:40.032Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:35:40: [31m[2026-04-16T07:35:40.033Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:36:00: [31m[2026-04-16T07:36:00.029Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:36:00: [31m[2026-04-16T07:36:00.029Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:36:00: [31m[2026-04-16T07:36:00.051Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:36:00: [31m[2026-04-16T07:36:00.052Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:36:20: [31m[2026-04-16T07:36:20.038Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:36:20: [31m[2026-04-16T07:36:20.038Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:36:20: [31m[2026-04-16T07:36:20.071Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:36:20: [31m[2026-04-16T07:36:20.071Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:53:51: [31m[2026-04-16T07:53:51.872Z] [ERROR] [worker] Worker 내부 오류: write ECONNABORTED[0m
+2026-04-16 16:53:51: [31m[2026-04-16T07:53:51.874Z] [ERROR] [worker] Worker 내부 오류: write ECONNABORTED[0m
+2026-04-16 16:53:52: [31m[2026-04-16T07:53:52.803Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:53:52: [31m[2026-04-16T07:53:52.809Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:53:52: [31m[2026-04-16T07:53:52.885Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:53:52: [31m[2026-04-16T07:53:52.887Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:53:53: [31m[2026-04-16T07:53:53.817Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:53:53: [31m[2026-04-16T07:53:53.819Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:53:53: [31m[2026-04-16T07:53:53.912Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:53:53: [31m[2026-04-16T07:53:53.913Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:53:54: [31m[2026-04-16T07:53:54.832Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:53:54: [31m[2026-04-16T07:53:54.833Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:53:54: [31m[2026-04-16T07:53:54.932Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:53:54: [31m[2026-04-16T07:53:54.932Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:53:55: [31m[2026-04-16T07:53:55.867Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:53:55: [31m[2026-04-16T07:53:55.869Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:53:55: [31m[2026-04-16T07:53:55.937Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:53:55: [31m[2026-04-16T07:53:55.938Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:53:56: [31m[2026-04-16T07:53:56.913Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:53:56: [31m[2026-04-16T07:53:56.914Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:53:56: [31m[2026-04-16T07:53:56.945Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:53:56: [31m[2026-04-16T07:53:56.946Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:53:58: [31m[2026-04-16T07:53:58.030Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:53:58: [31m[2026-04-16T07:53:58.031Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:53:58: [31m[2026-04-16T07:53:58.054Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 16:53:58: [31m[2026-04-16T07:53:58.055Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:01:54: [31m[2026-04-16T08:01:54.637Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:01:54: [31m[2026-04-16T08:01:54.637Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:01:54: [31m[2026-04-16T08:01:54.639Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:01:54: [31m[2026-04-16T08:01:54.640Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:01:55: [31m[2026-04-16T08:01:55.649Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:01:55: [31m[2026-04-16T08:01:55.651Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:01:55: [31m[2026-04-16T08:01:55.654Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:01:55: [31m[2026-04-16T08:01:55.657Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:01:56: [31m[2026-04-16T08:01:56.654Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:01:56: [31m[2026-04-16T08:01:56.655Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:01:56: [31m[2026-04-16T08:01:56.675Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:01:56: [31m[2026-04-16T08:01:56.675Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:01:57: [31m[2026-04-16T08:01:57.663Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:01:57: [31m[2026-04-16T08:01:57.663Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:01:57: [31m[2026-04-16T08:01:57.690Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:01:57: [31m[2026-04-16T08:01:57.691Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:01:58: [31m[2026-04-16T08:01:58.673Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:01:58: [31m[2026-04-16T08:01:58.675Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:01:58: [31m[2026-04-16T08:01:58.708Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:01:58: [31m[2026-04-16T08:01:58.709Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:01:59: [31m[2026-04-16T08:01:59.682Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:01:59: [31m[2026-04-16T08:01:59.682Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:01:59: [31m[2026-04-16T08:01:59.722Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:01:59: [31m[2026-04-16T08:01:59.724Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:02:00: [31m[2026-04-16T08:02:00.782Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:02:00: [31m[2026-04-16T08:02:00.782Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:02:00: [31m[2026-04-16T08:02:00.831Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:02:00: [31m[2026-04-16T08:02:00.833Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:02:03: [31m[2026-04-16T08:02:03.778Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:02:03: [31m[2026-04-16T08:02:03.779Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:02:03: [31m[2026-04-16T08:02:03.830Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:02:03: [31m[2026-04-16T08:02:03.831Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:22: [31m[2026-04-16T08:09:22.130Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:22: [31m[2026-04-16T08:09:22.130Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:22: [31m[2026-04-16T08:09:22.134Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:22: [31m[2026-04-16T08:09:22.135Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:23: [31m[2026-04-16T08:09:23.147Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:23: [31m[2026-04-16T08:09:23.147Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:23: [31m[2026-04-16T08:09:23.148Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:23: [31m[2026-04-16T08:09:23.148Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:24: [31m[2026-04-16T08:09:24.165Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:24: [31m[2026-04-16T08:09:24.165Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:24: [31m[2026-04-16T08:09:24.166Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:24: [31m[2026-04-16T08:09:24.166Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:25: [31m[2026-04-16T08:09:25.178Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:25: [31m[2026-04-16T08:09:25.178Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:25: [31m[2026-04-16T08:09:25.179Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:25: [31m[2026-04-16T08:09:25.180Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:26: [31m[2026-04-16T08:09:26.187Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:26: [31m[2026-04-16T08:09:26.188Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:26: [31m[2026-04-16T08:09:26.187Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:26: [31m[2026-04-16T08:09:26.189Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:27: [31m[2026-04-16T08:09:27.192Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:27: [31m[2026-04-16T08:09:27.192Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:27: [31m[2026-04-16T08:09:27.193Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:27: [31m[2026-04-16T08:09:27.193Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:28: [31m[2026-04-16T08:09:28.300Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:28: [31m[2026-04-16T08:09:28.300Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:28: [31m[2026-04-16T08:09:28.300Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:28: [31m[2026-04-16T08:09:28.301Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:31: [31m[2026-04-16T08:09:31.289Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:31: [31m[2026-04-16T08:09:31.291Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:31: [31m[2026-04-16T08:09:31.293Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 17:09:31: [31m[2026-04-16T08:09:31.294Z] [ERROR] [worker] Worker 내부 오류:[0m
+2026-04-16 18:22:56: [32m[2026-04-16T09:22:56.037Z] [INFO] [worker] [Worker] Job 1 처리 시작[0m
+2026-04-16 18:22:56: [32m[2026-04-16T09:22:56.044Z] [INFO] [orchestrator] [cli_1776331375891] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘 SNS..."[0m
+2026-04-16 18:22:56: [32m[2026-04-16T09:22:56.045Z] [INFO] [orchestrator] [cli_1776331375891] → 마케팅 부서로 라우팅[0m
+2026-04-16 18:22:56: [33m[2026-04-16T09:22:56.450Z] [WARN] [orchestrator] [cli_1776331375891] API 오류 - 1000ms 후 재시도 (1/3)[0m
+2026-04-16 18:22:57: [33m[2026-04-16T09:22:57.730Z] [WARN] [orchestrator] [cli_1776331375891] API 오류 - 2000ms 후 재시도 (2/3)[0m
+2026-04-16 18:23:00: [33m[2026-04-16T09:23:00.012Z] [WARN] [orchestrator] [cli_1776331375891] API 오류 - 4000ms 후 재시도 (3/3)[0m
+2026-04-16 18:23:04: [31m[2026-04-16T09:23:04.506Z] [ERROR] [orchestrator] [cli_1776331375891] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca7CvontbxqUAyprY1BZw"}[0m
+2026-04-16 18:23:04: [31m[2026-04-16T09:23:04.510Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776331375891]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca7CvontbxqUAyprY1BZw"}
+태스크: 이번 주 인스타그램 포스팅 3개 작성해줘 SNS[0m
+2026-04-16 18:23:06: [31m[2026-04-16T09:23:06.045Z] [ERROR] [worker] ❌ Job 1 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca7CvontbxqUAyprY1BZw"}[0m
+2026-04-16 18:23:08: [32m[2026-04-16T09:23:08.058Z] [INFO] [worker] [Worker] Job 1 처리 시작[0m
+2026-04-16 18:23:08: [32m[2026-04-16T09:23:08.058Z] [INFO] [orchestrator] [cli_1776331375891] 태스크 수신: "이번 주 인스타그램 포스팅 3개 작성해줘 SNS..."[0m
+2026-04-16 18:23:08: [32m[2026-04-16T09:23:08.059Z] [INFO] [orchestrator] [cli_1776331375891] → 마케팅 부서로 라우팅[0m
+2026-04-16 18:23:08: [33m[2026-04-16T09:23:08.286Z] [WARN] [orchestrator] [cli_1776331375891] API 오류 - 1000ms 후 재시도 (1/3)[0m
+2026-04-16 18:23:09: [33m[2026-04-16T09:23:09.509Z] [WARN] [orchestrator] [cli_1776331375891] API 오류 - 2000ms 후 재시도 (2/3)[0m
+2026-04-16 18:23:11: [33m[2026-04-16T09:23:11.756Z] [WARN] [orchestrator] [cli_1776331375891] API 오류 - 4000ms 후 재시도 (3/3)[0m
+2026-04-16 18:23:15: [31m[2026-04-16T09:23:15.999Z] [ERROR] [orchestrator] [cli_1776331375891] 태스크 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca7Cwfv9NgMJVy1CMZAEz"}[0m
+2026-04-16 18:23:16: [31m[2026-04-16T09:23:16.000Z] [ERROR] [notifier] [알림] 🚨 태스크 실패 [cli_1776331375891]: 오류: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca7Cwfv9NgMJVy1CMZAEz"}
+태스크: 이번 주 인스타그램 포스팅 3개 작성해줘 SNS[0m
+2026-04-16 18:23:17: [31m[2026-04-16T09:23:17.259Z] [ERROR] [worker] ❌ Job 1 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca7Cwfv9NgMJVy1CMZAEz"}[0m
+2026-04-16 18:23:30: [31m[2026-04-16T09:23:30.722Z] [ERROR] [queue] ❌ Job 1 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca7CxfJiThpavd26wHyb5"}[0m
+2026-04-16 18:23:30: [31m[2026-04-16T09:23:30.724Z] [ERROR] [queue] ❌ Job 1 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca7CxfJiThpavd26wHyb5"}[0m

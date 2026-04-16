@@ -1,0 +1,33 @@
+2026-04-16 11:14:11: [32m[2026-04-16T02:14:11.114Z] [INFO] [scheduler] ⏰ 스케줄러 시작...[0m
+2026-04-16 11:14:11: [32m[2026-04-16T02:14:11.147Z] [INFO] [scheduler] ✅ 스케줄러 등록 완료[0m
+2026-04-16 11:14:11: [32m[2026-04-16T02:14:11.147Z] [INFO] [scheduler]   - 평일 09:00: 일간 브리핑[0m
+2026-04-16 11:14:11: [32m[2026-04-16T02:14:11.147Z] [INFO] [scheduler]   - 매주 월 09:00: 주간 계획[0m
+2026-04-16 11:14:11: [32m[2026-04-16T02:14:11.147Z] [INFO] [scheduler]   - 평일 18:00: 일간 요약 알림[0m
+2026-04-16 11:14:11: [32m[2026-04-16T02:14:11.147Z] [INFO] [scheduler]   - 매달 1일 10:00: 월간 재무 리포트[0m
+2026-04-16 11:15:22: [31m[2026-04-16T02:15:22.796Z] [ERROR] [queue] ❌ Job 1 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6eK56um9N23m1dMqV4C"}[0m
+2026-04-16 11:22:20: [31m[2026-04-16T02:22:20.851Z] [ERROR] [queue] ❌ Job 2 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6equUaeyWTbf1V8DmWN"}[0m
+2026-04-16 11:22:46: [32m[2026-04-16T02:22:46.363Z] [INFO] [scheduler] ⏰ 스케줄러 시작...[0m
+2026-04-16 11:22:46: [32m[2026-04-16T02:22:46.391Z] [INFO] [scheduler] ✅ 스케줄러 등록 완료[0m
+2026-04-16 11:22:46: [32m[2026-04-16T02:22:46.391Z] [INFO] [scheduler]   - 평일 09:00: 일간 브리핑[0m
+2026-04-16 11:22:46: [32m[2026-04-16T02:22:46.391Z] [INFO] [scheduler]   - 매주 월 09:00: 주간 계획[0m
+2026-04-16 11:22:46: [32m[2026-04-16T02:22:46.391Z] [INFO] [scheduler]   - 평일 18:00: 일간 요약 알림[0m
+2026-04-16 11:22:46: [32m[2026-04-16T02:22:46.391Z] [INFO] [scheduler]   - 매달 1일 10:00: 월간 재무 리포트[0m
+2026-04-16 11:23:26: [31m[2026-04-16T02:23:26.625Z] [ERROR] [queue] ❌ Job 3 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6evkB8LgHNx6SDCvyFQ"}[0m
+2026-04-16 11:25:25: [32m[2026-04-16T02:25:25.372Z] [INFO] [scheduler] ⏰ 스케줄러 시작...[0m
+2026-04-16 11:25:25: [32m[2026-04-16T02:25:25.410Z] [INFO] [scheduler] ✅ 스케줄러 등록 완료[0m
+2026-04-16 11:25:25: [32m[2026-04-16T02:25:25.411Z] [INFO] [scheduler]   - 평일 09:00: 일간 브리핑[0m
+2026-04-16 11:25:25: [32m[2026-04-16T02:25:25.411Z] [INFO] [scheduler]   - 매주 월 09:00: 주간 계획[0m
+2026-04-16 11:25:25: [32m[2026-04-16T02:25:25.411Z] [INFO] [scheduler]   - 평일 18:00: 일간 요약 알림[0m
+2026-04-16 11:25:25: [32m[2026-04-16T02:25:25.411Z] [INFO] [scheduler]   - 매달 1일 10:00: 월간 재무 리포트[0m
+2026-04-16 11:26:07: [31m[2026-04-16T02:26:07.142Z] [ERROR] [queue] ❌ Job 4 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6f8at7Wc3uU3LDt3uQ1"}[0m
+2026-04-16 11:29:23: [31m[2026-04-16T02:29:23.959Z] [ERROR] [queue] ❌ Job 5 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6fP6agdTXM37bGfZbDb"}[0m
+2026-04-16 11:57:51: [32m[2026-04-16T02:57:51.462Z] [INFO] [scheduler] ⏰ 스케줄러 시작...[0m
+2026-04-16 11:57:51: [32m[2026-04-16T02:57:51.491Z] [INFO] [scheduler] ✅ 스케줄러 등록 완료[0m
+2026-04-16 11:57:51: [32m[2026-04-16T02:57:51.491Z] [INFO] [scheduler]   - 평일 09:00: 일간 브리핑[0m
+2026-04-16 11:57:51: [32m[2026-04-16T02:57:51.492Z] [INFO] [scheduler]   - 매주 월 09:00: 주간 계획[0m
+2026-04-16 11:57:51: [32m[2026-04-16T02:57:51.492Z] [INFO] [scheduler]   - 평일 18:00: 일간 요약 알림[0m
+2026-04-16 11:57:51: [32m[2026-04-16T02:57:51.492Z] [INFO] [scheduler]   - 매달 1일 10:00: 월간 재무 리포트[0m
+2026-04-16 11:58:34: [31m[2026-04-16T02:58:34.241Z] [ERROR] [queue] ❌ Job 6 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca6hc7KS62NBGk9rLpvMN"}[0m
+2026-04-16 18:00:00: [32m[2026-04-16T09:00:00.594Z] [INFO] [scheduler] 📊 일간 요약 알림 전송[0m
+2026-04-16 18:00:00: [32m[2026-04-16T09:00:00.610Z] [INFO] [notifier] [알림] 📊 AI 조직 일간 현황 리포트: 총 처리 태스크: 0개[0m
+2026-04-16 18:23:30: [31m[2026-04-16T09:23:30.721Z] [ERROR] [queue] ❌ Job 1 실패: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Ca7CxfJiThpavd26wHyb5"}[0m
